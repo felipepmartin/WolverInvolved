@@ -1,0 +1,18 @@
+/**
+ * How club messages are emailed ({@link Club.EmailConfig#delivery}).
+ */
+enum type Club.EmailConfig.Delivery {
+  /**
+   * Record who would be emailed, but send nothing.
+   */
+  SIMULATE = 'Simulate'
+  /**
+   * Send one test email per message to {@link Club.EmailConfig#testInbox} (or the signed-in user), showing the
+   * first recipient's version and the list of students who would be emailed. Safe for demo data.
+   */
+  TEST_INBOX = 'Test Inbox'
+  /**
+   * Email each student at their own address.
+   */
+  LIVE = 'Live'
+}

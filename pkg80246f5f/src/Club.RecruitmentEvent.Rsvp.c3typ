@@ -1,0 +1,25 @@
+/**
+ * One student on an event's RSVP list, as the hosting club sees it. Returned by {@link Club#eventRsvps}.
+ */
+type Club.RecruitmentEvent.Rsvp {
+  /**
+   * The student (profile fields a recruiter can see).
+   */
+  student: StudentProfile
+  /**
+   * The student's attendance status.
+   */
+  status: string enum StudentProfile.EventAttendance.Status
+  /**
+   * True when a recruiter checked the student in (or marked them absent) rather than the student.
+   */
+  confirmedByClub: boolean
+  /**
+   * How well the student matches the club, 0-100.
+   */
+  matchPercent: int
+  /**
+   * The student's stage in the club's pipeline; empty means New.
+   */
+  candidate: Club.Candidate
+}

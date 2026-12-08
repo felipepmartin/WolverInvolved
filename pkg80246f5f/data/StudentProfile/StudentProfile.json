@@ -1,0 +1,356 @@
+[
+  {
+    "id": "student_jordan_lee",
+    "name": "Jordan Lee",
+    "uniqname": "jordlee",
+    "email": "jordlee@umich.edu",
+    "major": "Computer Science",
+    "classYear": "Sophomore",
+    "graduationTerm": "Winter 2029",
+    "interests": [
+      "Development",
+      "AI",
+      "Startups",
+      "Product & Marketing",
+      "Technology"
+    ],
+    "bio": "CS sophomore who loves building side projects with React and Python. I'm looking for a team where I can ship real software for real users, learn product thinking, and maybe explore startups or machine learning.",
+    "linkedinUrl": "https://www.linkedin.com/in/jordlee",
+    "minor": "Entrepreneurship",
+    "schools": [
+      "LSA"
+    ]
+  },
+  {
+    "id": "student_priya_shah",
+    "name": "Priya Shah",
+    "uniqname": "priyash",
+    "email": "priyash@umich.edu",
+    "major": "Business Administration (BBA)",
+    "classYear": "Junior",
+    "graduationTerm": "Winter 2028",
+    "interests": [
+      "Consulting",
+      "Investment",
+      "Finance",
+      "Social Impact",
+      "Women in Business"
+    ],
+    "bio": "Ross BBA junior interested in strategy consulting and impact investing. I enjoy case competitions, financial modeling, and working with nonprofits, and I want to use business skills to create social impact.",
+    "linkedinUrl": "https://www.linkedin.com/in/priyash",
+    "minor": "Economics",
+    "schools": [
+      "Ross"
+    ]
+  },
+  {
+    "id": "student_marcus_johnson",
+    "name": "Marcus Johnson",
+    "uniqname": "marcjohn",
+    "email": "marcjohn@umich.edu",
+    "major": "Mechanical Engineering",
+    "schools": [
+      "College of Engineering"
+    ],
+    "classYear": "Freshman",
+    "graduationTerm": "Winter 2030",
+    "interests": [
+      "Project Team",
+      "Engineering",
+      "Sustainability",
+      "Robotics",
+      "Aerospace"
+    ],
+    "bio": "First-year mechanical engineer who wants hands-on experience on a project team. I like CAD, building things in the shop, and anything to do with clean energy, space, or robots.",
+    "linkedinUrl": "https://www.linkedin.com/in/marcjohn"
+  },
+  {
+    "id": "student_sofia_ramirez",
+    "name": "Sofia Ramirez",
+    "uniqname": "sofiaram",
+    "email": "sofiaram@umich.edu",
+    "major": "Public Health Sciences",
+    "classYear": "Sophomore",
+    "graduationTerm": "Winter 2029",
+    "interests": [
+      "Healthcare",
+      "Service",
+      "Social Impact",
+      "Cultural",
+      "Research"
+    ],
+    "bio": "Public health sophomore passionate about community health, mentoring younger students, and healthcare research. I'm also looking for cultural community and volunteer opportunities in Ann Arbor.",
+    "linkedinUrl": "https://www.linkedin.com/in/sofiaram",
+    "minor": "Spanish",
+    "schools": [
+      "School of Public Health"
+    ]
+  },
+  {
+    "id": "student_ethan_park",
+    "name": "Ethan Park",
+    "uniqname": "ethpark",
+    "email": "ethpark@umich.edu",
+    "major": "Computer Science",
+    "classYear": "Junior",
+    "graduationTerm": "Winter 2028",
+    "interests": [
+      "Development",
+      "AI",
+      "Data Science",
+      "Technology",
+      "Startups"
+    ],
+    "bio": "CS junior doing undergraduate research in machine learning. I've built three hackathon projects and want a team that ships real products, where I can mentor newer developers and keep learning about AI.",
+    "linkedinUrl": "https://www.linkedin.com/in/ethpark",
+    "minor": "Mathematics",
+    "schools": [
+      "College of Engineering"
+    ]
+  },
+  {
+    "id": "student_aisha_mohammed",
+    "name": "Aisha Mohammed",
+    "uniqname": "aishamo",
+    "email": "aishamo@umich.edu",
+    "major": "Information (UMSI)",
+    "schools": [
+      "School of Information"
+    ],
+    "classYear": "Sophomore",
+    "graduationTerm": "Winter 2029",
+    "interests": [
+      "Design",
+      "Product & Marketing",
+      "Social Impact",
+      "Technology"
+    ],
+    "bio": "UX-focused UMSI sophomore. I run user interviews, prototype in Figma, and love turning messy feedback into clean product decisions. I want to design tools for nonprofits and community groups.",
+    "linkedinUrl": "https://www.linkedin.com/in/aishamo"
+  },
+  {
+    "id": "student_liam_oconnor",
+    "name": "Liam O'Connor",
+    "uniqname": "liamoc",
+    "email": "liamoc@umich.edu",
+    "major": "Economics",
+    "classYear": "Junior",
+    "graduationTerm": "Winter 2028",
+    "interests": [
+      "Consulting",
+      "Investment",
+      "Finance",
+      "Strategy",
+      "Business"
+    ],
+    "bio": "Economics junior who enjoys market sizing, valuation, and case interviews. I spent the summer at a boutique advisory firm and want to sharpen strategy and financial modeling skills with a strong team.",
+    "linkedinUrl": "https://www.linkedin.com/in/liamoc",
+    "minor": "Business",
+    "schools": [
+      "LSA"
+    ]
+  },
+  {
+    "id": "student_mei_chen",
+    "name": "Mei Chen",
+    "uniqname": "meichen",
+    "email": "meichen@umich.edu",
+    "major": "Data Science",
+    "schools": [
+      "LSA"
+    ],
+    "classYear": "Sophomore",
+    "graduationTerm": "Winter 2029",
+    "interests": [
+      "Data Science",
+      "AI",
+      "Research",
+      "Healthcare"
+    ],
+    "bio": "Data science sophomore interested in machine learning for health. I enjoy Kaggle competitions, Python, and statistics, and I'm looking for research-oriented teams that apply data to real problems.",
+    "linkedinUrl": "https://www.linkedin.com/in/meichen"
+  },
+  {
+    "id": "student_noah_williams",
+    "name": "Noah Williams",
+    "uniqname": "noahwill",
+    "email": "noahwill@umich.edu",
+    "major": "Aerospace Engineering",
+    "schools": [
+      "College of Engineering"
+    ],
+    "classYear": "Freshman",
+    "graduationTerm": "Winter 2030",
+    "interests": [
+      "Project Team",
+      "Aerospace",
+      "Design",
+      "Engineering"
+    ],
+    "bio": "First-year aerospace engineer who has been building model rockets since middle school. I want hands-on project team experience with CAD, manufacturing, and launch testing.",
+    "linkedinUrl": "https://www.linkedin.com/in/noahwill"
+  },
+  {
+    "id": "student_grace_kim",
+    "name": "Grace Kim",
+    "uniqname": "gracekim",
+    "email": "gracekim@umich.edu",
+    "major": "Computer Engineering",
+    "schools": [
+      "College of Engineering"
+    ],
+    "classYear": "Junior",
+    "graduationTerm": "Winter 2028",
+    "interests": [
+      "Robotics",
+      "AI",
+      "Project Team",
+      "Development",
+      "Engineering"
+    ],
+    "bio": "Computer engineering junior who writes embedded firmware and computer vision code. I like teams that build real systems end to end, from hardware bring-up to the app people use.",
+    "linkedinUrl": "https://www.linkedin.com/in/gracekim",
+    "resumeVisibleToRecruiters": true
+  },
+  {
+    "id": "student_daniel_rivera",
+    "name": "Daniel Rivera",
+    "uniqname": "danrive",
+    "email": "danrive@umich.edu",
+    "major": "Business Administration (BBA)",
+    "classYear": "Sophomore",
+    "graduationTerm": "Winter 2029",
+    "interests": [
+      "Entrepreneurship",
+      "Startups",
+      "Leadership",
+      "Product & Marketing"
+    ],
+    "bio": "Ross sophomore who started a campus delivery side business. I'm excited about startups, product launches, and working with engineers to take an idea from pitch to customers.",
+    "linkedinUrl": "https://www.linkedin.com/in/danrive",
+    "minor": "Computer Science",
+    "schools": [
+      "Ross"
+    ]
+  },
+  {
+    "id": "student_hannah_goldberg",
+    "name": "Hannah Goldberg",
+    "uniqname": "hgold",
+    "email": "hgold@umich.edu",
+    "major": "Political Science",
+    "schools": [
+      "LSA"
+    ],
+    "classYear": "Senior",
+    "graduationTerm": "Winter 2027",
+    "interests": [
+      "Policy & Debate",
+      "Global Affairs",
+      "Leadership"
+    ],
+    "bio": "Political science senior focused on technology policy. I've competed in parliamentary debate for three years and enjoy writing policy memos on AI regulation and international affairs.",
+    "linkedinUrl": "https://www.linkedin.com/in/hgold"
+  },
+  {
+    "id": "student_omar_haddad",
+    "name": "Omar Haddad",
+    "uniqname": "ohaddad",
+    "email": "ohaddad@umich.edu",
+    "major": "Biomedical Engineering",
+    "schools": [
+      "College of Engineering"
+    ],
+    "classYear": "Junior",
+    "graduationTerm": "Winter 2028",
+    "interests": [
+      "Healthcare",
+      "Design",
+      "Project Team",
+      "Engineering"
+    ],
+    "bio": "Biomedical engineering junior interested in medical devices. I've shadowed in a hospital design lab and want to prototype low-cost devices with clinicians.",
+    "linkedinUrl": "https://www.linkedin.com/in/ohaddad"
+  },
+  {
+    "id": "student_chloe_martin",
+    "name": "Chloe Martin",
+    "uniqname": "chloemar",
+    "email": "chloemar@umich.edu",
+    "major": "Music Performance",
+    "schools": [
+      "SMTD"
+    ],
+    "classYear": "Freshman",
+    "graduationTerm": "Winter 2030",
+    "interests": [
+      "Performing Arts",
+      "Music",
+      "Arts"
+    ],
+    "bio": "First-year vocal performance major who loves arranging pop songs for small ensembles. Looking for a fun, close-knit group to perform with on campus.",
+    "linkedinUrl": "https://www.linkedin.com/in/chloemar"
+  },
+  {
+    "id": "student_arjun_patel",
+    "name": "Arjun Patel",
+    "uniqname": "arjunp",
+    "email": "arjunp@umich.edu",
+    "major": "Computer Science",
+    "classYear": "Senior",
+    "graduationTerm": "Winter 2027",
+    "interests": [
+      "Development",
+      "Startups",
+      "AI",
+      "Technology"
+    ],
+    "bio": "CS senior and full-stack developer. I've interned twice as a software engineer, built a React Native app with 2,000 users, and want to help a student team ship and mentor newer members before I graduate.",
+    "linkedinUrl": "https://www.linkedin.com/in/arjunp",
+    "minor": "Mathematics",
+    "schools": [
+      "LSA"
+    ],
+    "resumeVisibleToRecruiters": true
+  },
+  {
+    "id": "student_zoe_thompson",
+    "name": "Zoe Thompson",
+    "uniqname": "zoethom",
+    "email": "zoethom@umich.edu",
+    "major": "Environmental Science",
+    "schools": [
+      "LSA"
+    ],
+    "classYear": "Sophomore",
+    "graduationTerm": "Winter 2029",
+    "interests": [
+      "Sustainability",
+      "Service",
+      "Social Impact"
+    ],
+    "bio": "Environmental science sophomore who spends weekends doing stream monitoring. I want to join service groups working on local conservation.",
+    "linkedinUrl": "https://www.linkedin.com/in/zoethom",
+    "hiddenFromRecruiters": true
+  },
+  {
+    "id": "student_ben_carter",
+    "name": "Ben Carter",
+    "uniqname": "bencart",
+    "email": "bencart@umich.edu",
+    "major": "Statistics",
+    "schools": [
+      "LSA"
+    ],
+    "classYear": "Junior",
+    "graduationTerm": "Winter 2028",
+    "interests": [
+      "Data Science",
+      "Finance",
+      "Investment"
+    ],
+    "bio": "Statistics junior who builds quantitative trading models for fun. Interested in data-driven investing and analytics teams.",
+    "linkedinUrl": "https://www.linkedin.com/in/bencart",
+    "hiddenFromRecruiters": true
+  }
+]

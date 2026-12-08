@@ -1,0 +1,17 @@
+/**
+ * Who wrote a {@link MaizyChat.Message}.
+ */
+enum type MaizyChat.Message.Role {
+  /**
+   * The student.
+   */
+  USER = 'User'
+  /**
+   * Maizy, the AI guide.
+   */
+  ASSISTANT = 'Assistant'
+  /**
+   * The result of one of Maizy's tools (club search, tracker update, ...), fed back to the AI model.
+   */
+  TOOL = 'Tool'
+}

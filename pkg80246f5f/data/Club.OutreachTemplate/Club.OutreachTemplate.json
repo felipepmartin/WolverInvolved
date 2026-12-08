@@ -1,0 +1,30 @@
+[
+  {
+    "id": "tmpl_starter_event_announcement",
+    "name": "Event announcement",
+    "templateKind": "Event Announcement",
+    "subject": "{clubName}: {eventName} on {eventTime}",
+    "body": "Hi {studentFirstName},\n\nYou're invited to {eventName}, hosted by {clubName}.\n\nWhen: {eventTime}\nWhere: {eventLocation}\n\n{eventDescription}\n\nRSVP in WolverInvolved so we know you're coming. We'd love to meet you!\n\n{senderName}\n{clubName}"
+  },
+  {
+    "id": "tmpl_starter_application_announcement",
+    "name": "Applications are open",
+    "templateKind": "Application Announcement",
+    "subject": "{clubName} applications are open — due {applicationDeadline}",
+    "body": "Hi {studentFirstName},\n\nApplications for {clubName} are now open! Since you've shown interest in the club, we wanted to make sure you saw it first.\n\nApply here: {applicationLink}\nDeadline: {applicationDeadline}\n\nQuestions? Reply to this email or reach out to {senderEmail}.\n\n{senderName}\n{clubName}"
+  },
+  {
+    "id": "tmpl_starter_application_round",
+    "name": "Next round invitation",
+    "templateKind": "Application Round",
+    "subject": "{clubName}: you're invited to the {roundName}",
+    "body": "Hi {studentFirstName},\n\nThank you for applying to {clubName}. We enjoyed learning more about you and would like to invite you to the next step: the {roundName}.\n\nWe'll follow up with scheduling details shortly. If you have any questions in the meantime, contact {senderEmail}.\n\nCongratulations, and good luck!\n\n{senderName}\n{clubName}"
+  },
+  {
+    "id": "tmpl_starter_profile_match",
+    "name": "Profile match outreach",
+    "templateKind": "Profile Match",
+    "subject": "{studentFirstName}, we think you'd be a great fit for {clubName}",
+    "body": "Hi {studentFirstName},\n\nI'm reaching out from {clubName} because your WolverInvolved profile stood out to us. {matchReasons}\n\nWe're recruiting this term and would love to tell you more. Applications are due {applicationDeadline}: {applicationLink}\n\nFeel free to reply with any questions!\n\n{senderName}\n{clubName}"
+  }
+]

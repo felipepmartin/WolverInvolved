@@ -1,0 +1,25 @@
+/**
+ * The format of a {@link Club.RecruitmentEvent}.
+ */
+enum type Club.RecruitmentEvent.Kind {
+  /**
+   * The club's large kickoff meeting for prospective members.
+   */
+  MASS_MEETING = 'Mass Meeting'
+  /**
+   * A presentation about the club and its application process.
+   */
+  INFO_SESSION = 'Info Session'
+  /**
+   * Small-group or one-on-one conversations with current members.
+   */
+  COFFEE_CHAT = 'Coffee Chat'
+  /**
+   * A skills session such as a case, coding, or build workshop.
+   */
+  WORKSHOP = 'Workshop'
+  /**
+   * An informal social event to meet members.
+   */
+  SOCIAL = 'Social'
+}

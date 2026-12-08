@@ -1,0 +1,207 @@
+/**
+ * A University of Michigan student organization that students can discover, save, and recruit for.
+ * The inherited `name` is the club's display name.
+ */
+@db(index=['recruitingStatus', 'applicationDeadline'])
+entity type Club {
+  /**
+   * Short description of what the club does.
+   */
+  synopsis: string
+  /**
+   * Club types, e.g. "Consulting", "Investment", "Development", "Project Team".
+   */
+  clubTypes: [string]
+  /**
+   * Broad genres the club belongs to, e.g. "Business", "Engineering", "Arts".
+   */
+  genres: [string]
+  /**
+   * Topical themes the club focuses on, e.g. "AI", "Sustainability", "Social Impact".
+   */
+  themes: [string]
+  /**
+   * University of Michigan schools and colleges the club is affiliated with or mainly recruits from, e.g. "Ross",
+   * "LSA", "College of Engineering". Empty for clubs open to every school. The standard names are listed in
+   * {@link Club.TagCatalog#schoolAffiliations}. In {@link StudentProfile#recommendedClubs} an affiliation only adds
+   * to a club's tag match when it is one of the student's {@link StudentProfile#schools}, so being affiliated never
+   * lowers a club's score.
+   */
+  schoolAffiliations: [string]
+  /**
+   * The club's recruiting window for the current term.
+   */
+  recruitingStatus: string enum Club.RecruitingStatus
+  /**
+   * When applications open.
+   */
+  applicationOpens: datetime
+  /**
+   * When applications are due.
+   */
+  applicationDeadline: datetime
+  /**
+   * Where students submit an application.
+   */
+  applicationLink: string
+  /**
+   * Approximate number of active members.
+   */
+  memberCount: int
+  /**
+   * Regular meeting time and place, e.g. "Tuesdays 7pm, Ross R1240".
+   */
+  meetingInfo: string
+  /**
+   * The club's website.
+   */
+  websiteUrl: string
+  /**
+   * The club's Instagram profile.
+   */
+  instagramUrl: string
+  /**
+   * The club's LinkedIn page.
+   */
+  linkedinUrl: string
+  /**
+   * The club's Maize Pages (campus organization directory) listing.
+   */
+  maizePagesUrl: string
+  /**
+   * Names of the club's interview rounds in order, e.g. ["Coffee chat", "Case interview", "Final round"]. Recruiters
+   * move candidates through these ({@link Club.Candidate#interviewRound}); students see every round as Interviewing.
+   */
+  interviewRounds: [string]
+  /**
+   * Tags from the club's latest saved profile that an AI review found don't match its {@link Club#synopsis}. Set by
+   * {@link Club#refreshTagReviews}. Students see them flagged in Discover Clubs and the Application Tracker when
+   * {@link Club#tagReviewWarn} is true.
+   */
+  tagReviewUnrelated: [string]
+  /**
+   * True when enough of the club's saved tags seem unrelated to its description that students are warned the tags
+   * may not be accurate (same thresholds as {@link Club#tagFitCheck}, from {@link Club.RecruiterAiConfig}).
+   */
+  tagReviewWarn: boolean
+  /**
+   * Hash of the completion client, description, and tags the stored tag review covers. {@link Club#refreshTagReviews}
+   * reviews the club again when it changes.
+   */
+  tagReviewHash: string
+  /**
+   * When the stored tag review ran.
+   */
+  tagReviewedAt: datetime
+  /**
+   * Recruitment contacts the club publishes.
+   */
+  contacts: [Club.Contact](club)
+  /**
+   * Recruiting events the club hosts.
+   */
+  events: [Club.RecruitmentEvent](club)
+  /**
+   * Students in the club's recruiting pipeline.
+   */
+  candidates: [Club.Candidate](club)
+  /**
+   * The club's outreach templates. Read them with {@link Club#outreachTemplates}, which also creates the starters.
+   */
+  templates: [Club.OutreachTemplate](club)
+  /**
+   * Messages the club sent to students.
+   */
+  messages: [Club.OutreachMessage](club)
+  /**
+   * When the starter outreach templates were copied to the club ({@link Club#outreachTemplates}); empty until the
+   * club first opens its templates.
+   */
+  templatesCopiedAt: datetime
+
+  /**
+   * Returns every distinct club type, genre, and theme used across all clubs, plus the U-M school affiliations
+   * (the standard schools and colleges and any others clubs use), each sorted, for search filters, interest setup,
+   * and the recruiter tag editor.
+   */
+  tagCatalog: function(): Club.TagCatalog js
+
+  /**
+   * Computes AI embeddings ({@link Club.TextEmbedding}) for every club whose name, description, or tags changed
+   * since the last run, or for all clubs when `force` is true. Returns how many clubs were embedded. Called
+   * automatically by {@link StudentProfile#recommendedClubs}; run it directly after loading many clubs.
+   */
+  refreshEmbeddings: function(force: boolean): int py
+
+  /**
+   * Finds the clubs whose description and tags are closest in meaning to `query` (free text such as "hands-on
+   * engineering with a sustainability angle"), best first. Returns at most `limit` clubs (default 6).
+   */
+  semanticSearch: function(query: !string, limit: int): [Club.SearchHit] py
+
+  /**
+   * Returns the students a recruiter for this club can see, best match first. `scope` "interested" (the default)
+   * returns students who saved the club or RSVP'd to one of its events; "all" adds every student who did not hide
+   * their profile from recruiters, plus anyone already in the club's pipeline.
+   */
+  candidatePool: member function(scope: string): [Club.CandidateView] py
+  /**
+   * Returns a short-lived download link for a student's resume, or throws when this club may not see it: the student
+   * must have applied to the club or set {@link StudentProfile#resumeVisibleToRecruiters}. Returns null when the
+   * student has no resume.
+   */
+  candidateResumeUrl: member function(student: !StudentProfile): string js
+  /**
+   * Asks AI which of `tags` do not fit this club's `synopsis` (pass the unsaved draft from the profile editor), and
+   * whether there are enough of them to warn the recruiter that inaccurate tags hurt matching.
+   */
+  tagFitCheck: member function(synopsis: string, tags: [string]): Club.TagFitCheck py
+  /**
+   * Runs the AI tag review ({@link Club#tagFitCheck}) on the saved description and tags of each club in `clubIds`
+   * (every club when empty) whose description or tags changed since its last review, or on all of them when `force`
+   * is true, and stores the result in {@link Club#tagReviewUnrelated} and {@link Club#tagReviewWarn} for students to
+   * see. Returns how many clubs were reviewed. Clubs whose review could not run are left as they were and retried on
+   * the next call.
+   */
+  refreshTagReviews: function(force: boolean, clubIds: [string]): int py
+
+  /**
+   * Creates `event` for this club, or updates it when it has an id. With `notifyStudents`, a new event is announced to
+   * every interested student (saved the club or RSVP'd to its events), and a change to an event's time or location is
+   * sent to the students who RSVP'd; `sendEmail` also emails the students who allow it. Returns the saved event and the
+   * message sent, if any.
+   */
+  saveEvent: member function(event: !Club.RecruitmentEvent, notifyStudents: boolean, sendEmail: boolean): Club.EventSaveResult py
+  /**
+   * Returns the students who RSVP'd to one of this club's events, best match first, with their attendance and stage in
+   * the club's pipeline.
+   */
+  eventRsvps: member function(event: !Club.RecruitmentEvent): [Club.RecruitmentEvent.Rsvp] py
+  /**
+   * Records a student's attendance at one of this club's events as the club saw it: "Attended" or "Not Attended"
+   * (marked as confirmed by the club, which the student can no longer change), or "Going" to undo a check-in. Returns
+   * the attendance record.
+   */
+  checkIn: member function(event: !Club.RecruitmentEvent, student: !StudentProfile, status: !string): StudentProfile.EventAttendance js
+  /**
+   * Returns the club's outreach templates, sorted by kind and name. The first call copies the starter templates (one
+   * per kind) to the club so recruiters can edit them.
+   */
+  outreachTemplates: member function(): [Club.OutreachTemplate] js
+  /**
+   * Has AI write (or, given the current subject and body, revise) a message for this club, following the recruiter's
+   * own prompt. The draft uses placeholders such as `{studentFirstName}` so it can be sent to many students.
+   */
+  draftOutreach: member function(spec: !Club.OutreachDraftSpec): Club.OutreachDraft py
+  /**
+   * Shows who a message would reach and how it reads for each recipient, including whether each one would be
+   * emailed. Writes AI `{matchReasons}` sentences when {@link Club.OutreachSpec#aiPersonalize} is set. Sends nothing.
+   */
+  previewOutreach: member function(spec: !Club.OutreachSpec): Club.OutreachPreview py
+  /**
+   * Sends a message to the students in the spec's audience: a {@link StudentProfile.Notification} for each one, and an
+   * email to those who showed interest in the club and allow it ({@link Club.EmailConfig} decides real, test-inbox, or
+   * simulated email). Profile-match outreach moves students still at New to Contacted. Returns the sent message.
+   */
+  sendOutreach: member function(spec: !Club.OutreachSpec): Club.OutreachMessage py
+}

@@ -1,0 +1,21 @@
+/**
+ * Settings for Maizy ({@link MaizyChat#sendMessage}).
+ */
+type MaizyChat.Config mixes Config, Singleton {
+  /**
+   * Config key of the {@link GenaiCore.Llm.Completion.Client} Maizy uses.
+   */
+  completionClientKey: string = 'claude-sonnet-4.6'
+  /**
+   * Most rounds of tool calls Maizy may make before she must answer.
+   */
+  maxToolRounds: int = 6
+  /**
+   * How many of the chat's most recent messages are sent to the AI model as context.
+   */
+  historyMessages: int = 60
+  /**
+   * Most tokens in one AI model response.
+   */
+  maxTokens: int = 1500
+}

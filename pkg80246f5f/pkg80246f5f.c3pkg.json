@@ -1,0 +1,9 @@
+{
+  "author": "{{author}}",
+  "name": "pkg80246f5f",
+  "description": "{{description}}",
+  "dependencies": {
+    "mcpServer": "8.10"
+  },
+  "version": "1.0.0"
+}

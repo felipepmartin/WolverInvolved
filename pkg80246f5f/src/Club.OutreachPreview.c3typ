@@ -1,0 +1,26 @@
+/**
+ * Who a message would reach and how it reads for each of them. Returned by {@link Club#previewOutreach}.
+ */
+type Club.OutreachPreview {
+  /**
+   * Every recipient with their filled-in message.
+   */
+  recipients: [Club.OutreachPreview.Recipient]
+  /**
+   * How many recipients would be emailed.
+   */
+  emailCount: int
+  /**
+   * The `{matchReasons}` sentence used for each student (student id to sentence); pass it back in
+   * {@link Club.OutreachSpec#personalLines} to send the same text.
+   */
+  personalLines: map<string, string>
+  /**
+   * How email is currently delivered ({@link Club.EmailConfig#delivery}).
+   */
+  emailDelivery: string enum Club.EmailConfig.Delivery
+  /**
+   * Where emails go in test-inbox mode.
+   */
+  testInbox: string
+}

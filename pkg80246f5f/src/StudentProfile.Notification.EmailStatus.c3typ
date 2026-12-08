@@ -1,0 +1,37 @@
+/**
+ * Whether a {@link StudentProfile.Notification} was also emailed, and if not, why.
+ */
+enum type StudentProfile.Notification.EmailStatus {
+  /**
+   * Emailed to the student.
+   */
+  SENT = 'Sent'
+  /**
+   * Would have been emailed; sent to the test inbox instead ({@link Club.EmailConfig.Delivery#TEST_INBOX}).
+   */
+  TEST_INBOX = 'Sent to Test Inbox'
+  /**
+   * Would have been emailed; email is simulated ({@link Club.EmailConfig.Delivery#SIMULATE}).
+   */
+  SIMULATED = 'Simulated'
+  /**
+   * The club posted it in WolverInvolved only.
+   */
+  NOT_REQUESTED = 'In-App Only'
+  /**
+   * Not emailed: the student has not saved the club or RSVP'd to its events.
+   */
+  NO_INTEREST = 'No Interest Shown'
+  /**
+   * Not emailed: the student's {@link StudentProfile#clubEmailPreference} does not allow it.
+   */
+  STUDENT_SETTINGS = 'Student Settings'
+  /**
+   * Not emailed: the student has no email address.
+   */
+  NO_ADDRESS = 'No Email Address'
+  /**
+   * Emailing failed; see {@link Club.OutreachMessage#emailError}.
+   */
+  FAILED = 'Failed'
+}

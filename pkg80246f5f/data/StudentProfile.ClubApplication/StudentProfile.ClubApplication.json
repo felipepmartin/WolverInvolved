@@ -1,0 +1,382 @@
+[
+  {
+    "id": "app_student_jordan_lee_club_hack-blue",
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "status": "Applied",
+    "notes": "Submitted portfolio link. Follow up with Chloe after mass meeting."
+  },
+  {
+    "id": "app_student_jordan_lee_club_wolverine-ai-collective",
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "club": {
+      "id": "club_wolverine-ai-collective"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_jordan_lee_club_maize-product-management-club",
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "club": {
+      "id": "club_maize-product-management-club"
+    },
+    "status": "Interviewing",
+    "notes": "Product sense interview on Jan 28. Practice teardown of Spotify."
+  },
+  {
+    "id": "app_student_jordan_lee_club_arbor-ventures-society",
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "club": {
+      "id": "club_arbor-ventures-society"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_priya_shah_club_maize-strategy-group",
+    "student": {
+      "id": "student_priya_shah"
+    },
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "status": "Interviewing",
+    "notes": "Case round 1 scheduled. Review market sizing frameworks."
+  },
+  {
+    "id": "app_student_priya_shah_club_wolverine-capital-partners",
+    "student": {
+      "id": "student_priya_shah"
+    },
+    "club": {
+      "id": "club_wolverine-capital-partners"
+    },
+    "status": "Applied",
+    "notes": "Pitch: Costco. Coffee chat with Sara went well."
+  },
+  {
+    "id": "app_student_priya_shah_club_blue-maize-women-in-finance",
+    "student": {
+      "id": "student_priya_shah"
+    },
+    "club": {
+      "id": "club_blue-maize-women-in-finance"
+    },
+    "status": "Accepted",
+    "notes": "Joined! Mentorship circle starts in January."
+  },
+  {
+    "id": "app_student_priya_shah_club_wolverine-impact-consulting",
+    "student": {
+      "id": "student_priya_shah"
+    },
+    "club": {
+      "id": "club_wolverine-impact-consulting"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_marcus_johnson_club_maize-solar-racing",
+    "student": {
+      "id": "student_marcus_johnson"
+    },
+    "club": {
+      "id": "club_maize-solar-racing"
+    },
+    "status": "Saved",
+    "notes": "Interested in the electrical subteam."
+  },
+  {
+    "id": "app_student_marcus_johnson_club_wolverine-rocketry-lab",
+    "student": {
+      "id": "student_marcus_johnson"
+    },
+    "club": {
+      "id": "club_wolverine-rocketry-lab"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_marcus_johnson_club_blue-water-robotics",
+    "student": {
+      "id": "student_marcus_johnson"
+    },
+    "club": {
+      "id": "club_blue-water-robotics"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_sofia_ramirez_club_medtech-design-team",
+    "student": {
+      "id": "student_sofia_ramirez"
+    },
+    "club": {
+      "id": "club_medtech-design-team"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_sofia_ramirez_club_maize-mentors",
+    "student": {
+      "id": "student_sofia_ramirez"
+    },
+    "club": {
+      "id": "club_maize-mentors"
+    },
+    "status": "Accepted",
+    "notes": "Placement at Scarlett Middle School."
+  },
+  {
+    "id": "app_student_sofia_ramirez_club_biotech-research-society",
+    "student": {
+      "id": "student_sofia_ramirez"
+    },
+    "club": {
+      "id": "club_biotech-research-society"
+    },
+    "status": "Applied",
+    "notes": "Emailed Emily about lab placement."
+  },
+  {
+    "id": "app_student_sofia_ramirez_club_latin-american-business-society",
+    "student": {
+      "id": "student_sofia_ramirez"
+    },
+    "club": {
+      "id": "club_latin-american-business-society"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_ethan_park_club_hack-blue",
+    "student": {
+      "id": "student_ethan_park"
+    },
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_ethan_park_club_wolverine-ai-collective",
+    "student": {
+      "id": "student_ethan_park"
+    },
+    "club": {
+      "id": "club_wolverine-ai-collective"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_aisha_mohammed_club_hack-blue",
+    "student": {
+      "id": "student_aisha_mohammed"
+    },
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_aisha_mohammed_club_diag-dev-studio",
+    "student": {
+      "id": "student_aisha_mohammed"
+    },
+    "club": {
+      "id": "club_diag-dev-studio"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_aisha_mohammed_club_maize-product-management-club",
+    "student": {
+      "id": "student_aisha_mohammed"
+    },
+    "club": {
+      "id": "club_maize-product-management-club"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_liam_oconnor_club_maize-strategy-group",
+    "student": {
+      "id": "student_liam_oconnor"
+    },
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_liam_oconnor_club_wolverine-capital-partners",
+    "student": {
+      "id": "student_liam_oconnor"
+    },
+    "club": {
+      "id": "club_wolverine-capital-partners"
+    },
+    "status": "Interviewing",
+    "clubUpdatedAt": "2026-12-04T15:00:00-05:00"
+  },
+  {
+    "id": "app_student_mei_chen_club_maize-data-science-society",
+    "student": {
+      "id": "student_mei_chen"
+    },
+    "club": {
+      "id": "club_maize-data-science-society"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_mei_chen_club_biotech-research-society",
+    "student": {
+      "id": "student_mei_chen"
+    },
+    "club": {
+      "id": "club_biotech-research-society"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_noah_williams_club_wolverine-rocketry-lab",
+    "student": {
+      "id": "student_noah_williams"
+    },
+    "club": {
+      "id": "club_wolverine-rocketry-lab"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_noah_williams_club_maize-solar-racing",
+    "student": {
+      "id": "student_noah_williams"
+    },
+    "club": {
+      "id": "club_maize-solar-racing"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_grace_kim_club_hack-blue",
+    "student": {
+      "id": "student_grace_kim"
+    },
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "status": "Interviewing",
+    "clubUpdatedAt": "2026-12-03T10:00:00-05:00"
+  },
+  {
+    "id": "app_student_grace_kim_club_blue-water-robotics",
+    "student": {
+      "id": "student_grace_kim"
+    },
+    "club": {
+      "id": "club_blue-water-robotics"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_daniel_rivera_club_hack-blue",
+    "student": {
+      "id": "student_daniel_rivera"
+    },
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_daniel_rivera_club_arbor-ventures-society",
+    "student": {
+      "id": "student_daniel_rivera"
+    },
+    "club": {
+      "id": "club_arbor-ventures-society"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_hannah_goldberg_club_michigan-policy-debate-union",
+    "student": {
+      "id": "student_hannah_goldberg"
+    },
+    "club": {
+      "id": "club_michigan-policy-debate-union"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_omar_haddad_club_medtech-design-team",
+    "student": {
+      "id": "student_omar_haddad"
+    },
+    "club": {
+      "id": "club_medtech-design-team"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_chloe_martin_club_blue-notes-a-cappella",
+    "student": {
+      "id": "student_chloe_martin"
+    },
+    "club": {
+      "id": "club_blue-notes-a-cappella"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_arjun_patel_club_hack-blue",
+    "student": {
+      "id": "student_arjun_patel"
+    },
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "status": "Applied"
+  },
+  {
+    "id": "app_student_zoe_thompson_club_huron-river-restoration-corps",
+    "student": {
+      "id": "student_zoe_thompson"
+    },
+    "club": {
+      "id": "club_huron-river-restoration-corps"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_ben_carter_club_arbor-value-fund",
+    "student": {
+      "id": "student_ben_carter"
+    },
+    "club": {
+      "id": "club_arbor-value-fund"
+    },
+    "status": "Saved"
+  },
+  {
+    "id": "app_student_ben_carter_club_maize-strategy-group",
+    "student": {
+      "id": "student_ben_carter"
+    },
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "status": "Saved"
+  }
+]

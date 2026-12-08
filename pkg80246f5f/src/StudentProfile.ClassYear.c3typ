@@ -1,0 +1,25 @@
+/**
+ * A student's class standing.
+ */
+enum type StudentProfile.ClassYear {
+  /**
+   * First-year undergraduate.
+   */
+  FRESHMAN = 'Freshman'
+  /**
+   * Second-year undergraduate.
+   */
+  SOPHOMORE = 'Sophomore'
+  /**
+   * Third-year undergraduate.
+   */
+  JUNIOR = 'Junior'
+  /**
+   * Fourth-year or later undergraduate.
+   */
+  SENIOR = 'Senior'
+  /**
+   * Graduate or professional student.
+   */
+  GRADUATE = 'Graduate'
+}

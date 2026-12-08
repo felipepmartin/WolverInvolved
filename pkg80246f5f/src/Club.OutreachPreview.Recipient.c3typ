@@ -1,0 +1,29 @@
+/**
+ * One recipient of a club message in {@link Club.OutreachPreview}.
+ */
+type Club.OutreachPreview.Recipient {
+  /**
+   * The student.
+   */
+  studentId: string
+  /**
+   * The student's name.
+   */
+  studentName: string
+  /**
+   * The subject with placeholders filled in for this student.
+   */
+  subject: string
+  /**
+   * The body with placeholders filled in for this student.
+   */
+  body: string
+  /**
+   * True when this student would also be emailed.
+   */
+  emailAllowed: boolean
+  /**
+   * Why the student would not be emailed: a {@link StudentProfile.Notification.EmailStatus} value.
+   */
+  emailStatus: string enum StudentProfile.Notification.EmailStatus
+}

@@ -1,0 +1,17 @@
+/**
+ * A student's attendance at a {@link Club.RecruitmentEvent}.
+ */
+enum type StudentProfile.EventAttendance.Status {
+  /**
+   * RSVP'd and plans to attend.
+   */
+  GOING = 'Going'
+  /**
+   * Confirmed they attended.
+   */
+  ATTENDED = 'Attended'
+  /**
+   * RSVP'd but did not attend.
+   */
+  NOT_ATTENDED = 'Not Attended'
+}

@@ -1,0 +1,17 @@
+/**
+ * A club found by {@link Club#semanticSearch}, with how close in meaning it is to the query.
+ */
+type Club.SearchHit {
+  /**
+   * The club.
+   */
+  club: Club
+  /**
+   * AI meaning similarity between the query and the club, 0-1 (higher is closer).
+   */
+  similarity: double
+  /**
+   * The sentence of the club's description closest in meaning to the query.
+   */
+  closestPassage: string
+}

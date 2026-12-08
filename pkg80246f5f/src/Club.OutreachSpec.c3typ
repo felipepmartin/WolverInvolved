@@ -1,0 +1,61 @@
+/**
+ * What to send and to whom, for {@link Club#previewOutreach} and {@link Club#sendOutreach}.
+ */
+type Club.OutreachSpec {
+  /**
+   * What the message is about.
+   */
+  messageKind: !string enum Club.OutreachMessage.Kind
+  /**
+   * Subject; may use placeholders.
+   */
+  subject: !string
+  /**
+   * Body; may use placeholders.
+   */
+  body: !string
+  /**
+   * Who receives it.
+   */
+  audience: !string enum Club.OutreachMessage.Audience
+  /**
+   * The event for {@link Club.OutreachMessage.Audience#EVENT_RSVPS} and for event placeholders.
+   */
+  event: Club.RecruitmentEvent
+  /**
+   * The pipeline stage for {@link Club.OutreachMessage.Audience#STAGE}.
+   */
+  stage: string enum Club.Candidate.Stage
+  /**
+   * 1-based interview round for {@link Club.OutreachMessage.Audience#STAGE} when the stage is Interviewing; also fills
+   * `{roundName}`. Empty means every round.
+   */
+  interviewRound: int
+  /**
+   * Students for {@link Club.OutreachMessage.Audience#SELECTED}.
+   */
+  studentIds: [string]
+  /**
+   * Also email students who allow it. Email needs the student to have shown interest in the club and their
+   * {@link StudentProfile#clubEmailPreference} to allow this kind of message.
+   */
+  sendEmail: boolean
+  /**
+   * The club contact who signs the message; fills `{senderName}` and `{senderEmail}`.
+   */
+  senderContact: Club.Contact
+  /**
+   * The template the message started from.
+   */
+  template: Club.OutreachTemplate
+  /**
+   * Ask AI to write a personal `{matchReasons}` sentence for each student. Ignored when the body has no
+   * `{matchReasons}`.
+   */
+  aiPersonalize: boolean
+  /**
+   * `{matchReasons}` sentences already written for each student (student id to sentence), usually from
+   * {@link Club#previewOutreach}, so the recruiter sends exactly what they reviewed.
+   */
+  personalLines: map<string, string>
+}

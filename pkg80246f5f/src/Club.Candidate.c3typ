@@ -1,0 +1,44 @@
+/**
+ * A student in a {@link Club}'s recruiting pipeline, with the stage the club's recruiters track privately. Students see
+ * a stage only after a recruiter calls {@link Club.Candidate#pushToStudent}. Id is `cand_<clubId>_<studentId>`.
+ */
+@db(index=['club', 'student'])
+entity type Club.Candidate {
+  /**
+   * The recruiting club.
+   */
+  club: !Club
+  /**
+   * The student being recruited.
+   */
+  student: !StudentProfile
+  /**
+   * The club-side pipeline stage.
+   */
+  stage: !string enum Club.Candidate.Stage
+  /**
+   * 1-based index into the club's {@link Club#interviewRounds} while {@link Club.Candidate#stage} is
+   * {@link Club.Candidate.Stage#INTERVIEWING}; ignored otherwise.
+   */
+  interviewRound: int
+  /**
+   * Private notes the club's recruiters keep about the student. Never shown to the student.
+   */
+  recruiterNotes: string
+  /**
+   * The {@link StudentProfile.ClubApplication.Status} last pushed to the student's tracker, or empty if nothing was
+   * pushed yet.
+   */
+  pushedStatus: string enum StudentProfile.ClubApplication.Status
+  /**
+   * When the club last pushed a status to the student.
+   */
+  pushedAt: datetime
+
+  /**
+   * Shows this candidate's stage on the student's application tracker: Applied, any interview round (as
+   * Interviewing), Offer, Accepted, or Rejected. Adds the club to the student's tracker if they had not saved it.
+   * Throws for New and Contacted, which have no student-facing status. Returns the updated candidate.
+   */
+  pushToStudent: member function(): Club.Candidate js
+}

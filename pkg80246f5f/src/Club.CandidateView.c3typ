@@ -1,0 +1,68 @@
+/**
+ * One student as a club recruiter sees them: profile, how well they match the club, how they have shown interest,
+ * and where they are in the club's pipeline. Returned by {@link Club#candidatePool}.
+ */
+type Club.CandidateView {
+  /**
+   * The student's profile fields a recruiter can see (no file locations).
+   */
+  student: StudentProfile
+  /**
+   * How well the student matches the club, 0-100; the same score the student sees for this club in Discover Clubs.
+   */
+  matchPercent: int
+  /**
+   * Share of the club's tags that are in the student's interests, 0-1.
+   */
+  tagScore: double
+  /**
+   * AI meaning similarity between the student's profile and the club's description, 0-1.
+   */
+  meaningScore: double
+  /**
+   * The student's interests that are also tags on the club.
+   */
+  matchedInterests: [string]
+  /**
+   * The sentence of the club's description closest in meaning to the student's profile.
+   */
+  closestPassage: string
+  /**
+   * True when the student saved the club to their tracker.
+   */
+  saved: boolean
+  /**
+   * The student's own {@link StudentProfile.ClubApplication#status} for the club, when saved.
+   */
+  studentStatus: string enum StudentProfile.ClubApplication.Status
+  /**
+   * How many of the club's events the student RSVP'd to.
+   */
+  rsvpCount: int
+  /**
+   * How many of the club's events the student confirmed attending.
+   */
+  attendedCount: int
+  /**
+   * The club events the student RSVP'd to, as "<event title> · <attendance status>".
+   */
+  rsvpEvents: [string]
+  /**
+   * The club's pipeline record for the student, or empty while the student is still New.
+   */
+  candidate: Club.Candidate
+  /**
+   * True when the student uploaded a resume.
+   */
+  hasResume: boolean
+  /**
+   * True when the club may open the resume: the student applied to the club or made their resume visible to all
+   * recruiters ({@link StudentProfile#resumeVisibleToRecruiters}).
+   */
+  resumeVisible: boolean
+  /**
+   * True when any club can find the student under "All students" (they did not set
+   * {@link StudentProfile#hiddenFromRecruiters}).
+   */
+  openToAllClubs: boolean
+}
