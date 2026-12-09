@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "StudentProfile.CalendarItem.schema.json",
+  "title": "StudentProfile.CalendarItem",
+  "description": "One entry on a student's recruiting calendar: a club event or an application deadline. Returned by StudentProfile.calendarItems.",
+  "x-c3-kind": "value",
+  "type": "object",
+  "properties": {
+    "itemId": {
+      "type": "string",
+      "description": "Stable key: the event id, or `deadline_<clubId>` for a deadline."
+    },
+    "itemKind": {
+      "$ref": "StudentProfile.CalendarItem.Kind.schema.json",
+      "description": "Whether this is an event or a deadline."
+    },
+    "title": {
+      "type": "string",
+      "description": "Event title, or \"<Club> application due\" for a deadline."
+    },
+    "clubId": {
+      "type": "string",
+      "description": "The club the item belongs to."
+    },
+    "clubName": {
+      "type": "string",
+      "description": "The club's display name."
+    },
+    "eventKind": {
+      "type": "string",
+      "description": "The Club.RecruitmentEvent.eventKind for events; empty for deadlines."
+    },
+    "startTime": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the event starts, or the deadline time."
+    },
+    "endTime": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the event ends; empty for deadlines."
+    },
+    "location": {
+      "type": "string",
+      "description": "Event location; empty for deadlines."
+    },
+    "description": {
+      "type": "string",
+      "description": "Event description, or a reminder for a deadline."
+    },
+    "link": {
+      "type": "string",
+      "description": "The application link for a deadline, or the RSVP link for an event."
+    },
+    "attendanceStatus": {
+      "type": "string",
+      "description": "The student's StudentProfile.EventAttendance.status for an event, if they RSVP'd."
+    },
+    "applicationStatus": {
+      "type": "string",
+      "description": "The student's StudentProfile.ClubApplication.status for the club, if they saved it."
+    },
+    "cancelled": {
+      "type": "boolean",
+      "description": "True when the club cancelled the event."
+    },
+    "confirmedByClub": {
+      "type": "boolean",
+      "description": "True when the club confirmed the student's attendance at check-in; the student can no longer change it."
+    },
+    "capacity": {
+      "type": "integer",
+      "description": "The event's RSVP limit; empty means none."
+    },
+    "rsvpCount": {
+      "type": "integer",
+      "description": "How many students RSVP'd to the event."
+    }
+  }
+}

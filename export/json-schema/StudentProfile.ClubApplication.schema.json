@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "StudentProfile.ClubApplication.schema.json",
+  "title": "StudentProfile.ClubApplication",
+  "description": "A club a student saved to their application tracker, with the student's own status in that club's recruiting process.",
+  "x-c3-kind": "entity",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier (primary key)."
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name (inherited; meaning is given in the type description)."
+    },
+    "version": {
+      "type": "integer",
+      "description": "Optimistic-concurrency version, incremented on every write."
+    },
+    "student": {
+      "description": "Reference to StudentProfile (only id is required). The student tracking the club.",
+      "anyOf": [
+        {
+          "$ref": "StudentProfile.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "club": {
+      "description": "Reference to Club (only id is required). The club being tracked.",
+      "anyOf": [
+        {
+          "$ref": "Club.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "status": {
+      "$ref": "StudentProfile.ClubApplication.Status.schema.json",
+      "description": "The student's status in the club's recruiting process."
+    },
+    "notes": {
+      "type": "string",
+      "description": "The student's private notes, e.g. who they talked to or what to prepare."
+    },
+    "clubUpdatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the club last pushed a status to this application (Club.Candidate.pushToStudent); empty if the student set every status themselves."
+    },
+    "meta": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Platform-maintained metadata.",
+      "properties": {
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "required": [
+    "student",
+    "club",
+    "status"
+  ]
+}

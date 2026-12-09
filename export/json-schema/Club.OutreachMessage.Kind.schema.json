@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.OutreachMessage.Kind.schema.json",
+  "title": "Club.OutreachMessage.Kind",
+  "description": "What a club message is about. Decides the notification icon students see and which student email preference (StudentProfile.clubEmailPreference) applies: profile-match outreach is personal recruiting outreach, the rest are updates.",
+  "x-c3-kind": "enum",
+  "type": "string",
+  "enum": [
+    "Event Announcement",
+    "Event Update",
+    "Event Cancellation",
+    "Application Announcement",
+    "Application Round",
+    "Profile Match",
+    "General"
+  ],
+  "x-enum-descriptions": {
+    "Event Announcement": "Announces a new or upcoming club event.",
+    "Event Update": "Tells students who RSVP'd that an event's time, place, or details changed.",
+    "Event Cancellation": "Tells students who RSVP'd that an event was cancelled.",
+    "Application Announcement": "Announces that applications are open or a deadline is coming.",
+    "Application Round": "Invites students to, or updates them on, an application or interview round.",
+    "Profile Match": "Personal outreach to a student whose profile matches the club.",
+    "General": "Any other club announcement."
+  }
+}

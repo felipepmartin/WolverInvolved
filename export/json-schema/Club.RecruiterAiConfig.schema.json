@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.RecruiterAiConfig.schema.json",
+  "title": "Club.RecruiterAiConfig",
+  "description": "Settings for the AI features of the club recruiter portal, such as Club.tagFitCheck. Change them at runtime with `Club.RecruiterAiConfig.inst().setConfigValue('minUnrelatedTagsToWarn', 4)`.",
+  "x-c3-kind": "config",
+  "type": "object",
+  "properties": {
+    "completionClientKey": {
+      "type": "string",
+      "description": "Config key of the GenaiCore.Llm.Completion.Client used for recruiter AI features.",
+      "default": "default-completions"
+    },
+    "minUnrelatedTagsToWarn": {
+      "type": "integer",
+      "description": "How many unrelated tags trigger the warning, regardless of how many tags the club has.",
+      "default": 3
+    },
+    "unrelatedShareToWarn": {
+      "type": "number",
+      "description": "Share of a club's tags (0-1) that, when unrelated, triggers the warning even below Club.RecruiterAiConfig.minUnrelatedTagsToWarn (needs at least two unrelated tags).",
+      "default": 0.4
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "MaizyChat.Message.schema.json",
+  "title": "MaizyChat.Message",
+  "description": "One message in a MaizyChat. Student and Maizy replies are shown in the chat; tool calls and tool results are kept as MaizyChat.Message.internal messages so Maizy remembers what she looked up.",
+  "x-c3-kind": "entity",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier (primary key)."
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name (inherited; meaning is given in the type description)."
+    },
+    "version": {
+      "type": "integer",
+      "description": "Optimistic-concurrency version, incremented on every write."
+    },
+    "chat": {
+      "description": "Reference to MaizyChat (only id is required). The chat this message belongs to.",
+      "anyOf": [
+        {
+          "$ref": "MaizyChat.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "sequence": {
+      "type": "integer",
+      "description": "Position in the chat, starting at 1."
+    },
+    "role": {
+      "$ref": "MaizyChat.Message.Role.schema.json",
+      "description": "Who wrote the message."
+    },
+    "content": {
+      "type": "string",
+      "description": "The text shown in the chat (Markdown for Maizy's replies)."
+    },
+    "internal": {
+      "type": "boolean",
+      "description": "True for tool calls and tool results, which the chat UI hides."
+    },
+    "llmMessage": {
+      "type": "string",
+      "description": "The message exactly as sent to or received from the AI model (OpenAI chat format, as JSON), so the conversation can be replayed, including tool calls."
+    },
+    "clubIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Ids of the Clubs Maizy's reply mentions, shown as links under the message."
+    },
+    "studentIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Ids of the StudentProfiles (candidates) Maizy's reply mentions in a recruiter chat, shown as links to the candidates under the message."
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "$ref": "MaizyChat.Change.schema.json"
+      },
+      "description": "What Maizy changed while writing this reply, each with where the student can see it."
+    },
+    "meta": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Platform-maintained metadata.",
+      "properties": {
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "required": [
+    "chat",
+    "sequence",
+    "role"
+  ]
+}

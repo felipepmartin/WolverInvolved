@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.RecruitmentEvent.Kind.schema.json",
+  "title": "Club.RecruitmentEvent.Kind",
+  "description": "The format of a Club.RecruitmentEvent.",
+  "x-c3-kind": "enum",
+  "type": "string",
+  "enum": [
+    "Mass Meeting",
+    "Info Session",
+    "Coffee Chat",
+    "Workshop",
+    "Social"
+  ],
+  "x-enum-descriptions": {
+    "Mass Meeting": "The club's large kickoff meeting for prospective members.",
+    "Info Session": "A presentation about the club and its application process.",
+    "Coffee Chat": "Small-group or one-on-one conversations with current members.",
+    "Workshop": "A skills session such as a case, coding, or build workshop.",
+    "Social": "An informal social event to meet members."
+  }
+}

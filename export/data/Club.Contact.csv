@@ -1,0 +1,50 @@
+id,name,club_id,contact_kind,contact_role,email
+contact_maize-strategy-group_1,Recruitment Inbox,club_maize-strategy-group,General,Recruitment Inbox,msg-recruitment@umich.edu
+contact_maize-strategy-group_2,Avery Chen,club_maize-strategy-group,Person,VP of Recruitment,averyc@umich.edu
+contact_maize-strategy-group_3,Daniel Okafor,club_maize-strategy-group,Person,President,dokafor@umich.edu
+contact_diag-consulting-partners_1,Recruitment Inbox,club_diag-consulting-partners,General,Recruitment Inbox,dcp-board@umich.edu
+contact_diag-consulting-partners_2,Lena Park,club_diag-consulting-partners,Person,Director of Recruitment,lenapark@umich.edu
+contact_wolverine-impact-consulting_1,General Inbox,club_wolverine-impact-consulting,General,General Inbox,wic-info@umich.edu
+contact_wolverine-impact-consulting_2,Maya Robinson,club_wolverine-impact-consulting,Person,VP of Membership,mayarob@umich.edu
+contact_wolverine-capital-partners_1,Recruiting Inbox,club_wolverine-capital-partners,General,Recruiting Inbox,wcp-recruiting@umich.edu
+contact_wolverine-capital-partners_2,Ethan Brooks,club_wolverine-capital-partners,Person,Head of Recruiting,ebrooks@umich.edu
+contact_wolverine-capital-partners_3,Sara Haddad,club_wolverine-capital-partners,Person,Portfolio Manager,shaddad@umich.edu
+contact_arbor-value-fund_1,General Inbox,club_arbor-value-fund,General,General Inbox,arborvalue@umich.edu
+contact_blue-maize-women-in-finance_1,Board Inbox,club_blue-maize-women-in-finance,General,Board Inbox,bmwif-board@umich.edu
+contact_blue-maize-women-in-finance_2,Grace Liu,club_blue-maize-women-in-finance,Person,VP of Recruitment,graceliu@umich.edu
+contact_hack-blue_1,Recruitment Inbox,club_hack-blue,General,Recruitment Inbox,hackblue-recruit@umich.edu
+contact_hack-blue_2,Noah Patel,club_hack-blue,Person,Director of Engineering,noahpat@umich.edu
+contact_hack-blue_3,Chloe Martin,club_hack-blue,Person,Recruitment Chair,chloemar@umich.edu
+contact_diag-dev-studio_1,Studio Inbox,club_diag-dev-studio,General,Studio Inbox,diagdev@umich.edu
+contact_diag-dev-studio_2,Isabella Gomez,club_diag-dev-studio,Person,Studio Director,igomez@umich.edu
+contact_wolverine-ai-collective_1,General Inbox,club_wolverine-ai-collective,General,General Inbox,wolverine-ai@umich.edu
+contact_wolverine-ai-collective_2,Arjun Mehta,club_wolverine-ai-collective,Person,President,arjunm@umich.edu
+contact_maize-data-science-society_1,General Inbox,club_maize-data-science-society,General,General Inbox,mdss@umich.edu
+contact_maize-solar-racing_1,Recruitment Inbox,club_maize-solar-racing,General,Recruitment Inbox,maizesolar-recruit@umich.edu
+contact_maize-solar-racing_2,Owen Fischer,club_maize-solar-racing,Person,Chief Engineer,owenf@umich.edu
+contact_wolverine-rocketry-lab_1,Team Inbox,club_wolverine-rocketry-lab,General,Team Inbox,wrl-team@umich.edu
+contact_wolverine-rocketry-lab_2,Hannah Kowalski,club_wolverine-rocketry-lab,Person,Recruitment Lead,hkowal@umich.edu
+contact_blue-water-robotics_1,Recruitment Inbox,club_blue-water-robotics,General,Recruitment Inbox,bluewater-recruit@umich.edu
+contact_blue-water-robotics_2,Kevin Tran,club_blue-water-robotics,Person,Software Lead,kevintr@umich.edu
+contact_medtech-design-team_1,General Inbox,club_medtech-design-team,General,General Inbox,medtech-design@umich.edu
+contact_medtech-design-team_2,Priyanka Rao,club_medtech-design-team,Person,Project Director,prao@umich.edu
+contact_arbor-ventures-society_1,Founders Inbox,club_arbor-ventures-society,General,Founders Inbox,arborventures@umich.edu
+contact_arbor-ventures-society_2,Liam O'Connor,club_arbor-ventures-society,Person,Director of Fellows,liamoc@umich.edu
+contact_maize-product-management-club_1,Recruitment Inbox,club_maize-product-management-club,General,Recruitment Inbox,mpmc-recruit@umich.edu
+contact_maize-product-management-club_2,Sophie Wright,club_maize-product-management-club,Person,VP of Recruitment,sophiew@umich.edu
+contact_wolverine-marketing-collective_1,General Inbox,club_wolverine-marketing-collective,General,General Inbox,wmc-info@umich.edu
+contact_phi-sigma-wolverine_1,Rush Inbox,club_phi-sigma-wolverine,General,Rush Inbox,psw-rush@umich.edu
+contact_phi-sigma-wolverine_2,Marcus Allen,club_phi-sigma-wolverine,Person,VP of Membership,marcusal@umich.edu
+contact_maize-media-collective_1,Editors Inbox,club_maize-media-collective,General,Editors Inbox,maizemedia@umich.edu
+contact_maize-media-collective_2,Jada Washington,club_maize-media-collective,Person,Editor in Chief,jadaw@umich.edu
+contact_blue-notes-a-cappella_1,Auditions Inbox,club_blue-notes-a-cappella,General,Auditions Inbox,bluenotes@umich.edu
+contact_latin-american-business-society_1,Board Inbox,club_latin-american-business-society,General,Board Inbox,labs-board@umich.edu
+contact_latin-american-business-society_2,Diego Hernandez,club_latin-american-business-society,Person,President,diegohe@umich.edu
+contact_global-wolverines-exchange_1,General Inbox,club_global-wolverines-exchange,General,General Inbox,global-wolverines@umich.edu
+contact_maize-mentors_1,Volunteer Inbox,club_maize-mentors,General,Volunteer Inbox,maizementors@umich.edu
+contact_maize-mentors_2,Rachel Kim,club_maize-mentors,Person,Volunteer Coordinator,rachkim@umich.edu
+contact_huron-river-restoration-corps_1,General Inbox,club_huron-river-restoration-corps,General,General Inbox,hrrc@umich.edu
+contact_michigan-policy-debate-union_1,Team Inbox,club_michigan-policy-debate-union,General,Team Inbox,mpdu@umich.edu
+contact_michigan-policy-debate-union_2,Thomas Reed,club_michigan-policy-debate-union,Person,Head Coach,treed@umich.edu
+contact_biotech-research-society_1,General Inbox,club_biotech-research-society,General,General Inbox,biotech-society@umich.edu
+contact_biotech-research-society_2,Emily Zhang,club_biotech-research-society,Person,Research Placement Chair,emzhang@umich.edu

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.TextEmbedding.schema.json",
+  "title": "Club.TextEmbedding",
+  "description": "An AI embedding (a vector that captures meaning) of part of a Club's profile, used to match students to clubs by meaning. Maintained by Club.refreshEmbeddings; do not edit by hand.",
+  "x-c3-kind": "entity",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier (primary key)."
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name (inherited; meaning is given in the type description)."
+    },
+    "version": {
+      "type": "integer",
+      "description": "Optimistic-concurrency version, incremented on every write."
+    },
+    "club": {
+      "description": "Reference to Club (only id is required). The club this embedding describes.",
+      "anyOf": [
+        {
+          "$ref": "Club.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "chunkIndex": {
+      "type": "integer",
+      "description": "0 for the club's whole profile (name, description, and tags); 1 and up for each sentence of the description, in order."
+    },
+    "content": {
+      "type": "string",
+      "description": "The exact text that was embedded."
+    },
+    "embedding": {
+      "type": "string",
+      "description": "The embedding vector, stored as a JSON array of numbers, e.g. \"[0.012, -0.034, ...]\"."
+    },
+    "sourceHash": {
+      "type": "string",
+      "description": "Fingerprint of the club text and embedding client used, so Club.refreshEmbeddings can skip clubs that have not changed."
+    },
+    "meta": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Platform-maintained metadata.",
+      "properties": {
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "required": [
+    "club",
+    "chunkIndex",
+    "content",
+    "embedding",
+    "sourceHash"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.TagCatalog.schema.json",
+  "title": "Club.TagCatalog",
+  "description": "The distinct tags used across all Clubs, grouped by category. Returned by Club.tagCatalog.",
+  "x-c3-kind": "value",
+  "type": "object",
+  "properties": {
+    "clubTypes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Every distinct Club.clubTypes value, sorted."
+    },
+    "genres": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Every distinct Club.genres value, sorted."
+    },
+    "themes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Every distinct Club.themes value, sorted."
+    },
+    "schoolAffiliations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "The University of Michigan schools and colleges a club can be affiliated with (Club.schoolAffiliations), whether or not any club uses them yet, plus any other affiliation a club entered; sorted."
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "StudentProfile.Notification.schema.json",
+  "title": "StudentProfile.Notification",
+  "description": "A message from a club in a student's notifications: an announcement, event update, or recruiting outreach, with placeholders already filled in. Created by Club.sendOutreach.",
+  "x-c3-kind": "entity",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier (primary key)."
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name (inherited; meaning is given in the type description)."
+    },
+    "version": {
+      "type": "integer",
+      "description": "Optimistic-concurrency version, incremented on every write."
+    },
+    "student": {
+      "description": "Reference to StudentProfile (only id is required). The student who received it.",
+      "anyOf": [
+        {
+          "$ref": "StudentProfile.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "club": {
+      "description": "Reference to Club (only id is required). The club that sent it.",
+      "anyOf": [
+        {
+          "$ref": "Club.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "outreachMessage": {
+      "description": "Reference to Club.OutreachMessage (only id is required). The message it belongs to.",
+      "anyOf": [
+        {
+          "$ref": "Club.OutreachMessage.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "messageKind": {
+      "$ref": "Club.OutreachMessage.Kind.schema.json",
+      "description": "What it is about."
+    },
+    "title": {
+      "type": "string",
+      "description": "Title (the filled-in subject)."
+    },
+    "body": {
+      "type": "string",
+      "description": "The filled-in message."
+    },
+    "event": {
+      "description": "Reference to Club.RecruitmentEvent (only id is required). The event it is about, if any.",
+      "anyOf": [
+        {
+          "$ref": "Club.RecruitmentEvent.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "readAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the student read it; empty while unread."
+    },
+    "emailStatus": {
+      "$ref": "StudentProfile.Notification.EmailStatus.schema.json",
+      "description": "Whether it was also emailed, and if not, why."
+    },
+    "meta": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Platform-maintained metadata.",
+      "properties": {
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "required": [
+    "student",
+    "club",
+    "messageKind",
+    "title"
+  ]
+}

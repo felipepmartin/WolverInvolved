@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "StudentProfile.EventAttendance.Status.schema.json",
+  "title": "StudentProfile.EventAttendance.Status",
+  "description": "A student's attendance at a Club.RecruitmentEvent.",
+  "x-c3-kind": "enum",
+  "type": "string",
+  "enum": [
+    "Going",
+    "Attended",
+    "Not Attended"
+  ],
+  "x-enum-descriptions": {
+    "Going": "RSVP'd and plans to attend.",
+    "Attended": "Confirmed they attended.",
+    "Not Attended": "RSVP'd but did not attend."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.RecruitingStatus.schema.json",
+  "title": "Club.RecruitingStatus",
+  "description": "Where a Club is in its recruiting cycle for the current term.",
+  "x-c3-kind": "enum",
+  "type": "string",
+  "enum": [
+    "Open",
+    "Upcoming",
+    "Rolling",
+    "Closed"
+  ],
+  "x-enum-descriptions": {
+    "Open": "Applications are being accepted now.",
+    "Upcoming": "Recruiting has been announced and applications open soon.",
+    "Rolling": "The club accepts new members at any time of the year.",
+    "Closed": "Recruiting for this term has ended."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "MaizyChat.Message.Role.schema.json",
+  "title": "MaizyChat.Message.Role",
+  "description": "Who wrote a MaizyChat.Message.",
+  "x-c3-kind": "enum",
+  "type": "string",
+  "enum": [
+    "User",
+    "Assistant",
+    "Tool"
+  ],
+  "x-enum-descriptions": {
+    "User": "The student.",
+    "Assistant": "Maizy, the AI guide.",
+    "Tool": "The result of one of Maizy's tools (club search, tracker update, ...), fed back to the AI model."
+  }
+}
