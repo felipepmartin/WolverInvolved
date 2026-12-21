@@ -1,0 +1,75 @@
+[
+  {
+    "id": "cand_club_hack-blue_student_jordan_lee",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "stage": "Applied",
+    "recruiterNotes": "Strong portfolio; ask about the React side project in the coffee chat."
+  },
+  {
+    "id": "cand_club_hack-blue_student_grace_kim",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "student": {
+      "id": "student_grace_kim"
+    },
+    "stage": "Interviewing",
+    "recruiterNotes": "Great coffee chat. Technical interview scheduled for Jan 19.",
+    "interviewRound": 2,
+    "pushedStatus": "Interviewing",
+    "pushedAt": "2026-12-03T10:00:00-05:00"
+  },
+  {
+    "id": "cand_club_hack-blue_student_arjun_patel",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "student": {
+      "id": "student_arjun_patel"
+    },
+    "stage": "Offer",
+    "recruiterNotes": "Unanimous yes after team fit. Send offer email before break."
+  },
+  {
+    "id": "cand_club_hack-blue_student_ethan_park",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "student": {
+      "id": "student_ethan_park"
+    },
+    "stage": "Contacted",
+    "recruiterNotes": "Messaged after the tech talk; seemed interested in the ML project."
+  },
+  {
+    "id": "cand_club_maize-strategy-group_student_liam_oconnor",
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "student": {
+      "id": "student_liam_oconnor"
+    },
+    "stage": "Interviewing",
+    "recruiterNotes": "Solid market-sizing in first round.",
+    "interviewRound": 1
+  },
+  {
+    "id": "cand_club_wolverine-capital-partners_student_liam_oconnor",
+    "club": {
+      "id": "club_wolverine-capital-partners"
+    },
+    "student": {
+      "id": "student_liam_oconnor"
+    },
+    "stage": "Interviewing",
+    "recruiterNotes": "Behavioral went well; technical next.",
+    "interviewRound": 2,
+    "pushedStatus": "Interviewing",
+    "pushedAt": "2026-12-04T15:00:00-05:00"
+  }
+]

@@ -1,0 +1,25 @@
+/**
+ * Which students a club message goes to. Resolved when the message is sent ({@link Club#sendOutreach}).
+ */
+enum type Club.OutreachMessage.Audience {
+  /**
+   * Students who RSVP'd to {@link Club.OutreachSpec#event}.
+   */
+  EVENT_RSVPS = 'Event RSVPs'
+  /**
+   * Students who saved the club to their tracker.
+   */
+  SAVED = 'Saved'
+  /**
+   * Students at {@link Club.OutreachSpec#stage} (and {@link Club.OutreachSpec#interviewRound}) of the club's pipeline.
+   */
+  STAGE = 'Pipeline Stage'
+  /**
+   * Students who saved the club or RSVP'd to any of its events.
+   */
+  INTERESTED = 'Interested'
+  /**
+   * The students listed in {@link Club.OutreachSpec#studentIds}.
+   */
+  SELECTED = 'Selected Students'
+}

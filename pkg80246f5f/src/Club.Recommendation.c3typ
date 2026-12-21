@@ -1,0 +1,36 @@
+/**
+ * A club recommended to a student, ranked by a blend of tag overlap and AI meaning similarity between the student's
+ * profile and the club's description. Returned by {@link StudentProfile#recommendedClubs}.
+ */
+type Club.Recommendation {
+  /**
+   * The recommended club.
+   */
+  club: Club
+  /**
+   * Combined ranking score, 0-1: {@link Club.Recommendation.Config#tagWeight} × tagScore +
+   * {@link Club.Recommendation.Config#meaningWeight} × meaningScore, plus a small boost for clubs that are recruiting.
+   */
+  score: double
+  /**
+   * How well the club matches, 0-100, shown to the student.
+   */
+  matchPercent: int
+  /**
+   * Share of the club's tags that match the student's interests, 0-1.
+   */
+  tagScore: double
+  /**
+   * AI meaning similarity between the student's interests, major, and bio and the club's description and tags,
+   * scaled across all clubs so the closest club is 1 and the furthest is 0.
+   */
+  meaningScore: double
+  /**
+   * The student's interests that are also tags on this club.
+   */
+  matchedInterests: [string]
+  /**
+   * The sentence from the club's description whose meaning is closest to the student's profile.
+   */
+  closestPassage: string
+}

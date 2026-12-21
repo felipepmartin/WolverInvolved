@@ -1,0 +1,39 @@
+/**
+ * What kind of change Maizy made, which decides where it shows up in the app.
+ */
+enum type MaizyChat.Change.Kind {
+  /**
+   * Saved a club, changed its status, or added a note. Visible on the club in the Application Tracker.
+   */
+  TRACKER_UPDATED = 'Tracker Updated'
+  /**
+   * Removed a club from the tracker. The club is still visible in Discover Clubs.
+   */
+  TRACKER_REMOVED = 'Tracker Removed'
+  /**
+   * RSVP'd, confirmed attendance, or cleared an RSVP for an event. Visible on the Calendar.
+   */
+  EVENT_ATTENDANCE = 'Event Attendance'
+  /**
+   * Changed the student's profile interests. Visible on My Profile.
+   */
+  PROFILE_INTERESTS = 'Profile Interests'
+  /**
+   * Recruiter chat: saved changes to the club profile. Visible on the recruiter Club Profile page.
+   */
+  CLUB_PROFILE = 'Club Profile'
+  /**
+   * Recruiter chat: created, updated, or cancelled one of the club's events. Visible on the recruiter Calendar.
+   */
+  CLUB_EVENT = 'Club Event'
+  /**
+   * Recruiter chat: changed a candidate's pipeline stage, pushed a status to the student, or added a private note.
+   * Visible on the candidate in Candidates.
+   */
+  CANDIDATE = 'Candidate'
+  /**
+   * Recruiter chat: wrote a message draft ({@link MaizyChat.Change#outreach}). Nothing is sent; the recruiter opens
+   * the draft on the Outreach page to review and send it.
+   */
+  OUTREACH_DRAFT = 'Outreach Draft'
+}

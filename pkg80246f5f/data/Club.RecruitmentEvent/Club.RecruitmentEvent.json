@@ -1,0 +1,590 @@
+[
+  {
+    "id": "event_maize-strategy-group_1",
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "name": "Fall Coffee Chats",
+    "eventKind": "Coffee Chat",
+    "startTime": "2026-11-18T17:00:00-05:00",
+    "endTime": "2026-11-18T19:00:00-05:00",
+    "location": "Ross School of Business, Winter Garden",
+    "description": "Drop in to meet current analysts and project leads over coffee."
+  },
+  {
+    "id": "event_maize-strategy-group_2",
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "name": "Winter Mass Meeting",
+    "eventKind": "Mass Meeting",
+    "startTime": "2027-01-12T19:00:00-05:00",
+    "endTime": "2027-01-12T20:30:00-05:00",
+    "location": "Ross School of Business, Blau Auditorium",
+    "description": "Learn about MSG, our project portfolio, and the winter recruiting timeline."
+  },
+  {
+    "id": "event_maize-strategy-group_3",
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "name": "Case Interview Workshop",
+    "eventKind": "Workshop",
+    "startTime": "2027-01-20T18:30:00-05:00",
+    "endTime": "2027-01-20T20:00:00-05:00",
+    "location": "Ross School of Business, R0220",
+    "description": "Walk through a live market-sizing case with senior consultants. No experience needed."
+  },
+  {
+    "id": "event_diag-consulting-partners_1",
+    "club": {
+      "id": "club_diag-consulting-partners"
+    },
+    "name": "Info Session",
+    "eventKind": "Info Session",
+    "startTime": "2026-12-10T19:00:00-05:00",
+    "endTime": "2026-12-10T20:00:00-05:00",
+    "location": "Michigan Union, Pond Room",
+    "description": "Hear about past client engagements and how our application works."
+  },
+  {
+    "id": "event_diag-consulting-partners_2",
+    "club": {
+      "id": "club_diag-consulting-partners"
+    },
+    "name": "Coffee Chats",
+    "eventKind": "Coffee Chat",
+    "startTime": "2027-01-14T16:00:00-05:00",
+    "endTime": "2027-01-14T18:00:00-05:00",
+    "location": "Espresso Royale, South University",
+    "description": "Informal conversations with our project managers."
+  },
+  {
+    "id": "event_wolverine-impact-consulting_1",
+    "club": {
+      "id": "club_wolverine-impact-consulting"
+    },
+    "name": "Impact Mixer",
+    "eventKind": "Social",
+    "startTime": "2026-12-03T18:00:00-05:00",
+    "endTime": "2026-12-03T19:30:00-05:00",
+    "location": "Weill Hall, Annenberg Auditorium",
+    "description": "Meet members and hear from our nonprofit partners."
+  },
+  {
+    "id": "event_wolverine-impact-consulting_2",
+    "club": {
+      "id": "club_wolverine-impact-consulting"
+    },
+    "name": "Winter Mass Meeting",
+    "eventKind": "Mass Meeting",
+    "startTime": "2027-01-19T19:00:00-05:00",
+    "endTime": "2027-01-19T20:00:00-05:00",
+    "location": "Weill Hall, Annenberg Auditorium",
+    "description": "Overview of WIC projects and the application process."
+  },
+  {
+    "id": "event_wolverine-capital-partners_1",
+    "club": {
+      "id": "club_wolverine-capital-partners"
+    },
+    "name": "Stock Pitch Night",
+    "eventKind": "Info Session",
+    "startTime": "2026-12-09T19:00:00-05:00",
+    "endTime": "2026-12-09T20:30:00-05:00",
+    "location": "Ross School of Business, Robertson Auditorium",
+    "description": "Watch senior analysts pitch their top ideas and learn how WCP works."
+  },
+  {
+    "id": "event_wolverine-capital-partners_2",
+    "club": {
+      "id": "club_wolverine-capital-partners"
+    },
+    "name": "Technical Finance Workshop",
+    "eventKind": "Workshop",
+    "startTime": "2027-01-13T18:00:00-05:00",
+    "endTime": "2027-01-13T19:30:00-05:00",
+    "location": "Ross School of Business, R0240",
+    "description": "Accounting and valuation crash course for prospective analysts."
+  },
+  {
+    "id": "event_wolverine-capital-partners_3",
+    "club": {
+      "id": "club_wolverine-capital-partners"
+    },
+    "name": "Coffee Chats",
+    "eventKind": "Coffee Chat",
+    "startTime": "2027-01-21T16:00:00-05:00",
+    "endTime": "2027-01-21T18:00:00-05:00",
+    "location": "Ross School of Business, Winter Garden",
+    "description": "Sign up for 15-minute chats with sector heads."
+  },
+  {
+    "id": "event_arbor-value-fund_1",
+    "club": {
+      "id": "club_arbor-value-fund"
+    },
+    "name": "Annual Letters Reading Group",
+    "eventKind": "Social",
+    "startTime": "2027-01-17T16:00:00-05:00",
+    "endTime": "2027-01-17T17:30:00-05:00",
+    "location": "Shapiro Library, Room 2160",
+    "description": "Open discussion of this year's investor letters. Snacks provided."
+  },
+  {
+    "id": "event_blue-maize-women-in-finance_1",
+    "club": {
+      "id": "club_blue-maize-women-in-finance"
+    },
+    "name": "Holiday Networking Social",
+    "eventKind": "Social",
+    "startTime": "2026-12-11T18:00:00-05:00",
+    "endTime": "2026-12-11T19:30:00-05:00",
+    "location": "Ross School of Business, Colloquium",
+    "description": "Meet members and alumni before winter break."
+  },
+  {
+    "id": "event_blue-maize-women-in-finance_2",
+    "club": {
+      "id": "club_blue-maize-women-in-finance"
+    },
+    "name": "Mentorship Kickoff",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-15T18:00:00-05:00",
+    "endTime": "2027-01-15T19:30:00-05:00",
+    "location": "Ross School of Business, R1220",
+    "description": "Learn how mentorship circles work and meet this term's mentors."
+  },
+  {
+    "id": "event_hack-blue_1",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "name": "Tech Talk: Shipping Your First App",
+    "eventKind": "Workshop",
+    "startTime": "2026-11-20T18:00:00-05:00",
+    "endTime": "2026-11-20T19:30:00-05:00",
+    "location": "Bob and Betty Beyster Building, 1670",
+    "description": "Hands-on intro to building and deploying a web app."
+  },
+  {
+    "id": "event_hack-blue_2",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "name": "Winter Mass Meeting",
+    "eventKind": "Mass Meeting",
+    "startTime": "2027-01-11T19:00:00-05:00",
+    "endTime": "2027-01-11T20:00:00-05:00",
+    "location": "Bob and Betty Beyster Building, 1670",
+    "description": "Meet the teams and learn about this semester's client projects."
+  },
+  {
+    "id": "event_hack-blue_3",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "name": "Coffee Chats",
+    "eventKind": "Coffee Chat",
+    "startTime": "2027-01-18T17:00:00-05:00",
+    "endTime": "2027-01-18T19:00:00-05:00",
+    "location": "Duderstadt Center, 2nd Floor",
+    "description": "Talk one-on-one with project leads."
+  },
+  {
+    "id": "event_diag-dev-studio_1",
+    "club": {
+      "id": "club_diag-dev-studio"
+    },
+    "name": "Portfolio Night",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-14T19:00:00-05:00",
+    "endTime": "2027-01-14T20:00:00-05:00",
+    "location": "Duderstadt Center, Video Studio",
+    "description": "See what we built last term and how to join a studio team."
+  },
+  {
+    "id": "event_wolverine-ai-collective_1",
+    "club": {
+      "id": "club_wolverine-ai-collective"
+    },
+    "name": "LLM Workshop",
+    "eventKind": "Workshop",
+    "startTime": "2026-12-02T18:00:00-05:00",
+    "endTime": "2026-12-02T20:00:00-05:00",
+    "location": "Bob and Betty Beyster Building, 1620",
+    "description": "Build a retrieval-augmented chatbot in two hours."
+  },
+  {
+    "id": "event_wolverine-ai-collective_2",
+    "club": {
+      "id": "club_wolverine-ai-collective"
+    },
+    "name": "Winter Kickoff",
+    "eventKind": "Mass Meeting",
+    "startTime": "2027-01-13T19:00:00-05:00",
+    "endTime": "2027-01-13T20:00:00-05:00",
+    "location": "Chesebrough Auditorium",
+    "description": "Projects, reading groups, and how to apply."
+  },
+  {
+    "id": "event_wolverine-ai-collective_3",
+    "club": {
+      "id": "club_wolverine-ai-collective"
+    },
+    "name": "Kaggle Team Mixer",
+    "eventKind": "Social",
+    "startTime": "2027-01-22T18:00:00-05:00",
+    "endTime": "2027-01-22T19:30:00-05:00",
+    "location": "Duderstadt Center, Connector",
+    "description": "Find teammates for the winter competition."
+  },
+  {
+    "id": "event_maize-data-science-society_1",
+    "club": {
+      "id": "club_maize-data-science-society"
+    },
+    "name": "Datathon Info Night",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-19T18:00:00-05:00",
+    "endTime": "2027-01-19T19:00:00-05:00",
+    "location": "Weiser Hall, 10th Floor",
+    "description": "Everything you need to know about the winter datathon."
+  },
+  {
+    "id": "event_maize-solar-racing_1",
+    "club": {
+      "id": "club_maize-solar-racing"
+    },
+    "name": "Shop Open House",
+    "eventKind": "Info Session",
+    "startTime": "2026-12-05T11:00:00-05:00",
+    "endTime": "2026-12-05T13:00:00-05:00",
+    "location": "Wilson Student Team Project Center",
+    "description": "Tour the shop and see the current car up close."
+  },
+  {
+    "id": "event_maize-solar-racing_2",
+    "club": {
+      "id": "club_maize-solar-racing"
+    },
+    "name": "Winter Mass Meeting",
+    "eventKind": "Mass Meeting",
+    "startTime": "2027-01-12T19:00:00-05:00",
+    "endTime": "2027-01-12T20:00:00-05:00",
+    "location": "Chrysler Center, Chesebrough Auditorium",
+    "description": "Meet each subteam and learn about the recruiting process."
+  },
+  {
+    "id": "event_wolverine-rocketry-lab_1",
+    "club": {
+      "id": "club_wolverine-rocketry-lab"
+    },
+    "name": "Launch Recap Night",
+    "eventKind": "Social",
+    "startTime": "2026-11-21T18:00:00-05:00",
+    "endTime": "2026-11-21T19:30:00-05:00",
+    "location": "Francois-Xavier Bagnoud Building, 1010",
+    "description": "Watch launch footage and meet the team."
+  },
+  {
+    "id": "event_wolverine-rocketry-lab_2",
+    "club": {
+      "id": "club_wolverine-rocketry-lab"
+    },
+    "name": "New Member Info Session",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-14T19:00:00-05:00",
+    "endTime": "2027-01-14T20:00:00-05:00",
+    "location": "Francois-Xavier Bagnoud Building, 1010",
+    "description": "How subteams work and what we look for."
+  },
+  {
+    "id": "event_wolverine-rocketry-lab_3",
+    "club": {
+      "id": "club_wolverine-rocketry-lab"
+    },
+    "name": "CAD Workshop",
+    "eventKind": "Workshop",
+    "startTime": "2027-01-23T13:00:00-05:00",
+    "endTime": "2027-01-23T15:00:00-05:00",
+    "location": "Duderstadt Center, Fabrication Studio",
+    "description": "Intro to SolidWorks for prospective members."
+  },
+  {
+    "id": "event_blue-water-robotics_1",
+    "club": {
+      "id": "club_blue-water-robotics"
+    },
+    "name": "Pool Test Demo",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-16T10:00:00-05:00",
+    "endTime": "2027-01-16T12:00:00-05:00",
+    "location": "Canham Natatorium",
+    "description": "Watch our AUV run its competition tasks."
+  },
+  {
+    "id": "event_medtech-design-team_1",
+    "club": {
+      "id": "club_medtech-design-team"
+    },
+    "name": "Clinician Panel",
+    "eventKind": "Info Session",
+    "startTime": "2026-12-07T18:00:00-05:00",
+    "endTime": "2026-12-07T19:00:00-05:00",
+    "location": "Lurie Biomedical Engineering Building, 1123",
+    "description": "Hear clinicians describe the problems our teams tackled."
+  },
+  {
+    "id": "event_medtech-design-team_2",
+    "club": {
+      "id": "club_medtech-design-team"
+    },
+    "name": "Winter Info Session",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-20T19:00:00-05:00",
+    "endTime": "2027-01-20T20:00:00-05:00",
+    "location": "Lurie Biomedical Engineering Building, 1123",
+    "description": "Learn about this term's projects and the application."
+  },
+  {
+    "id": "event_arbor-ventures-society_1",
+    "club": {
+      "id": "club_arbor-ventures-society"
+    },
+    "name": "Founder Fireside Chat",
+    "eventKind": "Info Session",
+    "startTime": "2026-12-10T18:30:00-05:00",
+    "endTime": "2026-12-10T19:30:00-05:00",
+    "location": "Michigan Union, Rogel Ballroom",
+    "description": "Alumni founders share their path from dorm room to Series A."
+  },
+  {
+    "id": "event_arbor-ventures-society_2",
+    "club": {
+      "id": "club_arbor-ventures-society"
+    },
+    "name": "Pitch Practice Night",
+    "eventKind": "Workshop",
+    "startTime": "2027-01-21T19:00:00-05:00",
+    "endTime": "2027-01-21T20:30:00-05:00",
+    "location": "Michigan Union, 3100",
+    "description": "Bring an idea and practice a 60-second pitch."
+  },
+  {
+    "id": "event_maize-product-management-club_1",
+    "club": {
+      "id": "club_maize-product-management-club"
+    },
+    "name": "Product Teardown Workshop",
+    "eventKind": "Workshop",
+    "startTime": "2026-12-09T18:00:00-05:00",
+    "endTime": "2026-12-09T19:30:00-05:00",
+    "location": "Ross School of Business, R0230",
+    "description": "Break down a popular app and pitch an improvement."
+  },
+  {
+    "id": "event_maize-product-management-club_2",
+    "club": {
+      "id": "club_maize-product-management-club"
+    },
+    "name": "Winter Info Session",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-13T18:00:00-05:00",
+    "endTime": "2027-01-13T19:00:00-05:00",
+    "location": "Ross School of Business, R0230",
+    "description": "Learn about the PM fellowship and application timeline."
+  },
+  {
+    "id": "event_wolverine-marketing-collective_1",
+    "club": {
+      "id": "club_wolverine-marketing-collective"
+    },
+    "name": "Brand Lab",
+    "eventKind": "Workshop",
+    "startTime": "2027-01-15T18:00:00-05:00",
+    "endTime": "2027-01-15T19:30:00-05:00",
+    "location": "Ross School of Business, R1250",
+    "description": "Create a mini social campaign with a team."
+  },
+  {
+    "id": "event_phi-sigma-wolverine_1",
+    "club": {
+      "id": "club_phi-sigma-wolverine"
+    },
+    "name": "Rush Night 1: Meet the Chapter",
+    "eventKind": "Social",
+    "startTime": "2027-01-11T19:00:00-05:00",
+    "endTime": "2027-01-11T21:00:00-05:00",
+    "location": "Michigan Union, Rogel Ballroom",
+    "description": "Casual night to meet brothers and learn about PSW."
+  },
+  {
+    "id": "event_phi-sigma-wolverine_2",
+    "club": {
+      "id": "club_phi-sigma-wolverine"
+    },
+    "name": "Rush Night 2: Professional Night",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-13T19:00:00-05:00",
+    "endTime": "2027-01-13T21:00:00-05:00",
+    "location": "Michigan Union, Rogel Ballroom",
+    "description": "Business casual. Hear about our professional programming."
+  },
+  {
+    "id": "event_maize-media-collective_1",
+    "club": {
+      "id": "club_maize-media-collective"
+    },
+    "name": "Pitch Meeting",
+    "eventKind": "Mass Meeting",
+    "startTime": "2027-01-18T19:00:00-05:00",
+    "endTime": "2027-01-18T20:00:00-05:00",
+    "location": "Student Publications Building, Newsroom",
+    "description": "Pitch a story, podcast, or video idea for the winter issue."
+  },
+  {
+    "id": "event_blue-notes-a-cappella_1",
+    "club": {
+      "id": "club_blue-notes-a-cappella"
+    },
+    "name": "Winter Concert",
+    "eventKind": "Social",
+    "startTime": "2026-12-12T20:00:00-05:00",
+    "endTime": "2026-12-12T21:30:00-05:00",
+    "location": "Rackham Auditorium",
+    "description": "Our end-of-semester show. Free admission."
+  },
+  {
+    "id": "event_blue-notes-a-cappella_2",
+    "club": {
+      "id": "club_blue-notes-a-cappella"
+    },
+    "name": "Auditions",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-14T18:00:00-05:00",
+    "endTime": "2027-01-14T22:00:00-05:00",
+    "location": "Moore Building, Room 2058",
+    "description": "Prepare 30 seconds of a song of your choice."
+  },
+  {
+    "id": "event_latin-american-business-society_1",
+    "club": {
+      "id": "club_latin-american-business-society"
+    },
+    "name": "Cafecito Social",
+    "eventKind": "Social",
+    "startTime": "2026-12-04T17:00:00-05:00",
+    "endTime": "2026-12-04T18:30:00-05:00",
+    "location": "Trotter Multicultural Center",
+    "description": "Coffee, pan dulce, and community."
+  },
+  {
+    "id": "event_latin-american-business-society_2",
+    "club": {
+      "id": "club_latin-american-business-society"
+    },
+    "name": "Recruiting Panel",
+    "eventKind": "Info Session",
+    "startTime": "2027-01-20T18:30:00-05:00",
+    "endTime": "2027-01-20T19:30:00-05:00",
+    "location": "Ross School of Business, R0210",
+    "description": "Alumni share how they landed roles in banking and consulting."
+  },
+  {
+    "id": "event_global-wolverines-exchange_1",
+    "club": {
+      "id": "club_global-wolverines-exchange"
+    },
+    "name": "Lunar New Year Night",
+    "eventKind": "Social",
+    "startTime": "2027-01-29T18:00:00-05:00",
+    "endTime": "2027-01-29T21:00:00-05:00",
+    "location": "Michigan League, Ballroom",
+    "description": "Food, performances, and games from across Asia."
+  },
+  {
+    "id": "event_maize-mentors_1",
+    "club": {
+      "id": "club_maize-mentors"
+    },
+    "name": "Volunteer Orientation",
+    "eventKind": "Info Session",
+    "startTime": "2026-11-19T18:00:00-05:00",
+    "endTime": "2026-11-19T19:00:00-05:00",
+    "location": "School of Education, Room 1322",
+    "description": "Background check and training overview."
+  },
+  {
+    "id": "event_maize-mentors_2",
+    "club": {
+      "id": "club_maize-mentors"
+    },
+    "name": "Winter Kickoff",
+    "eventKind": "Mass Meeting",
+    "startTime": "2027-01-12T18:00:00-05:00",
+    "endTime": "2027-01-12T19:00:00-05:00",
+    "location": "School of Education, Room 1322",
+    "description": "Meet site leads and pick your placement."
+  },
+  {
+    "id": "event_huron-river-restoration-corps_1",
+    "club": {
+      "id": "club_huron-river-restoration-corps"
+    },
+    "name": "Winter Stream Monitoring",
+    "eventKind": "Workshop",
+    "startTime": "2027-01-23T09:00:00-05:00",
+    "endTime": "2027-01-23T12:00:00-05:00",
+    "location": "Nichols Arboretum, Main Entrance",
+    "description": "Help sample insects to measure stream health. Dress warmly."
+  },
+  {
+    "id": "event_michigan-policy-debate-union_1",
+    "club": {
+      "id": "club_michigan-policy-debate-union"
+    },
+    "name": "Public Debate: AI Regulation",
+    "eventKind": "Info Session",
+    "startTime": "2026-12-08T19:00:00-05:00",
+    "endTime": "2026-12-08T20:30:00-05:00",
+    "location": "Rackham Amphitheatre",
+    "description": "Watch our varsity team debate AI policy. Q&A after."
+  },
+  {
+    "id": "event_michigan-policy-debate-union_2",
+    "club": {
+      "id": "club_michigan-policy-debate-union"
+    },
+    "name": "Intro to Debate Workshop",
+    "eventKind": "Workshop",
+    "startTime": "2027-01-14T19:00:00-05:00",
+    "endTime": "2027-01-14T20:30:00-05:00",
+    "location": "Haven Hall, 3463",
+    "description": "No experience needed."
+  },
+  {
+    "id": "event_biotech-research-society_1",
+    "club": {
+      "id": "club_biotech-research-society"
+    },
+    "name": "Lab Placement Info Session",
+    "eventKind": "Info Session",
+    "startTime": "2026-12-10T18:00:00-05:00",
+    "endTime": "2026-12-10T19:00:00-05:00",
+    "location": "Palmer Commons, Forum Hall",
+    "description": "How to find and apply to a research lab."
+  },
+  {
+    "id": "event_biotech-research-society_2",
+    "club": {
+      "id": "club_biotech-research-society"
+    },
+    "name": "Journal Club",
+    "eventKind": "Workshop",
+    "startTime": "2027-01-21T18:00:00-05:00",
+    "endTime": "2027-01-21T19:00:00-05:00",
+    "location": "Palmer Commons, 4th Floor",
+    "description": "Discuss a recent CRISPR paper."
+  }
+]

@@ -1,0 +1,13 @@
+/**
+ * What a {@link StudentProfile.CalendarItem} represents.
+ */
+enum type StudentProfile.CalendarItem.Kind {
+  /**
+   * A club's recruiting event.
+   */
+  EVENT = 'Event'
+  /**
+   * A club's application deadline.
+   */
+  DEADLINE = 'Deadline'
+}

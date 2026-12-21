@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "MaizyChat.schema.json",
+  "title": "MaizyChat",
+  "description": "A conversation with Maizy, WolverInvolved's AI guide. A chat belongs either to a student (set MaizyChat.student), where Maizy finds clubs and updates the student's tracker, or to a club's recruiters (set MaizyChat.club), where she edits the club profile, drafts outreach, creates events, and finds candidates. Exactly one of the two is set. An owner can have many chats; the newest is shown by default.",
+  "x-c3-kind": "entity",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier (primary key)."
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name (inherited; meaning is given in the type description)."
+    },
+    "version": {
+      "type": "integer",
+      "description": "Optimistic-concurrency version, incremented on every write."
+    },
+    "student": {
+      "description": "Reference to StudentProfile (only id is required). The student Maizy is helping, for student chats. Every tracker change Maizy makes applies to this student.",
+      "anyOf": [
+        {
+          "$ref": "StudentProfile.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "club": {
+      "description": "Reference to Club (only id is required). The club whose recruiters Maizy is helping, for recruiter chats. Every change Maizy makes applies to this club, and she only sees the candidates this club may see (Club.candidatePool).",
+      "anyOf": [
+        {
+          "$ref": "Club.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "title": {
+      "type": "string",
+      "description": "Short title taken from the first message."
+    },
+    "pendingActions": {
+      "type": "string",
+      "description": "Changes Maizy proposed in a recruiter chat that wait for the recruiter's yes, as JSON keyed by action id. Each one can only be carried out in a later turn than the one that proposed it, so Maizy cannot propose and confirm a change in the same reply."
+    },
+    "messages": {
+      "type": "array",
+      "items": {
+        "description": "Reference to MaizyChat.Message (only id is required).",
+        "anyOf": [
+          {
+            "$ref": "MaizyChat.Message.schema.json"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        ]
+      },
+      "description": "Read-only: the MaizyChat.Message rows whose chat points here. The chat's messages, including Maizy's internal tool calls (MaizyChat.Message.internal).",
+      "readOnly": true
+    },
+    "meta": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Platform-maintained metadata.",
+      "properties": {
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

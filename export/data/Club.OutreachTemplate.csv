@@ -1,0 +1,45 @@
+id,name,template_kind,subject,body
+tmpl_starter_event_announcement,Event announcement,Event Announcement,{clubName}: {eventName} on {eventTime},"Hi {studentFirstName},
+
+You're invited to {eventName}, hosted by {clubName}.
+
+When: {eventTime}
+Where: {eventLocation}
+
+{eventDescription}
+
+RSVP in WolverInvolved so we know you're coming. We'd love to meet you!
+
+{senderName}
+{clubName}"
+tmpl_starter_application_announcement,Applications are open,Application Announcement,{clubName} applications are open — due {applicationDeadline},"Hi {studentFirstName},
+
+Applications for {clubName} are now open! Since you've shown interest in the club, we wanted to make sure you saw it first.
+
+Apply here: {applicationLink}
+Deadline: {applicationDeadline}
+
+Questions? Reply to this email or reach out to {senderEmail}.
+
+{senderName}
+{clubName}"
+tmpl_starter_application_round,Next round invitation,Application Round,{clubName}: you're invited to the {roundName},"Hi {studentFirstName},
+
+Thank you for applying to {clubName}. We enjoyed learning more about you and would like to invite you to the next step: the {roundName}.
+
+We'll follow up with scheduling details shortly. If you have any questions in the meantime, contact {senderEmail}.
+
+Congratulations, and good luck!
+
+{senderName}
+{clubName}"
+tmpl_starter_profile_match,Profile match outreach,Profile Match,"{studentFirstName}, we think you'd be a great fit for {clubName}","Hi {studentFirstName},
+
+I'm reaching out from {clubName} because your WolverInvolved profile stood out to us. {matchReasons}
+
+We're recruiting this term and would love to tell you more. Applications are due {applicationDeadline}: {applicationLink}
+
+Feel free to reply with any questions!
+
+{senderName}
+{clubName}"

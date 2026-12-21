@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.Recommendation.Config.schema.json",
+  "title": "Club.Recommendation.Config",
+  "description": "Settings for club recommendations (StudentProfile.recommendedClubs). Change them at runtime with `Club.Recommendation.Config.inst().setConfigValue('tagWeight', 0.6)`.",
+  "x-c3-kind": "config",
+  "type": "object",
+  "properties": {
+    "embeddingClientKey": {
+      "type": "string",
+      "description": "Config key of the GenaiCore.Llm.Embedding.Client used to embed club and student text. Changing it means every club is re-embedded on the next Club.refreshEmbeddings.",
+      "default": "embedding-client-1"
+    },
+    "tagWeight": {
+      "type": "number",
+      "description": "Weight of the tag match (share of the club's tags in the student's interests). Combined with Club.Recommendation.Config.meaningWeight; the two should add up to 1.",
+      "default": 0.5
+    },
+    "meaningWeight": {
+      "type": "number",
+      "description": "Weight of the meaning match (AI similarity between the student's profile and the club's description and tags).",
+      "default": 0.5
+    },
+    "minMeaningScoreWithoutTags": {
+      "type": "number",
+      "description": "Minimum meaning score (0-1) a club needs to be recommended when none of its tags match the student's interests.",
+      "default": 0.6
+    }
+  }
+}

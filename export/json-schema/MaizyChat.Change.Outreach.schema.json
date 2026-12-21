@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "MaizyChat.Change.Outreach.schema.json",
+  "title": "MaizyChat.Change.Outreach",
+  "description": "A message Maizy drafted for a club's recruiters, with the audience she suggests. It is only a draft: the recruiter opens it on the Outreach page, previews it, and sends it with Club.sendOutreach. Stored on MaizyChat.Change.outreach.",
+  "x-c3-kind": "value",
+  "type": "object",
+  "properties": {
+    "messageKind": {
+      "$ref": "Club.OutreachMessage.Kind.schema.json",
+      "description": "What kind of message this is."
+    },
+    "subject": {
+      "type": "string",
+      "description": "The subject, with placeholders such as `{eventName}`."
+    },
+    "body": {
+      "type": "string",
+      "description": "The body, with placeholders such as `{studentFirstName}`."
+    },
+    "audience": {
+      "$ref": "Club.OutreachMessage.Audience.schema.json",
+      "description": "Who Maizy suggests sending it to."
+    },
+    "eventId": {
+      "type": "string",
+      "description": "The Club.RecruitmentEvent the message is about, for event messages and the event-RSVP audience."
+    },
+    "stage": {
+      "$ref": "Club.Candidate.Stage.schema.json",
+      "description": "The pipeline stage to message, for the Club.OutreachMessage.Audience.STAGE audience."
+    },
+    "interviewRound": {
+      "type": "integer",
+      "description": "The 1-based interview round, when MaizyChat.Change.Outreach.stage is Interviewing."
+    },
+    "studentIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "The students to message, for the Club.OutreachMessage.Audience.SELECTED audience."
+    },
+    "recipientCount": {
+      "type": "integer",
+      "description": "How many students the suggested audience reaches when Maizy drafted it."
+    },
+    "emailCount": {
+      "type": "integer",
+      "description": "How many of them could be emailed when Maizy drafted it."
+    }
+  },
+  "required": [
+    "messageKind",
+    "subject",
+    "body"
+  ]
+}

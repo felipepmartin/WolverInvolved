@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.Candidate.schema.json",
+  "title": "Club.Candidate",
+  "description": "A student in a Club's recruiting pipeline, with the stage the club's recruiters track privately. Students see a stage only after a recruiter calls Club.Candidate.pushToStudent. Id is `cand_<clubId>_<studentId>`.",
+  "x-c3-kind": "entity",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier (primary key)."
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name (inherited; meaning is given in the type description)."
+    },
+    "version": {
+      "type": "integer",
+      "description": "Optimistic-concurrency version, incremented on every write."
+    },
+    "club": {
+      "description": "Reference to Club (only id is required). The recruiting club.",
+      "anyOf": [
+        {
+          "$ref": "Club.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "student": {
+      "description": "Reference to StudentProfile (only id is required). The student being recruited.",
+      "anyOf": [
+        {
+          "$ref": "StudentProfile.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "stage": {
+      "$ref": "Club.Candidate.Stage.schema.json",
+      "description": "The club-side pipeline stage."
+    },
+    "interviewRound": {
+      "type": "integer",
+      "description": "1-based index into the club's Club.interviewRounds while Club.Candidate.stage is Club.Candidate.Stage.INTERVIEWING; ignored otherwise."
+    },
+    "recruiterNotes": {
+      "type": "string",
+      "description": "Private notes the club's recruiters keep about the student. Never shown to the student."
+    },
+    "pushedStatus": {
+      "$ref": "StudentProfile.ClubApplication.Status.schema.json",
+      "description": "The StudentProfile.ClubApplication.Status last pushed to the student's tracker, or empty if nothing was pushed yet."
+    },
+    "pushedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the club last pushed a status to the student."
+    },
+    "meta": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Platform-maintained metadata.",
+      "properties": {
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "required": [
+    "club",
+    "student",
+    "stage"
+  ]
+}

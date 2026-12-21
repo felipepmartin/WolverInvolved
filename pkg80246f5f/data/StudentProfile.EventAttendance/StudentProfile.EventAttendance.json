@@ -1,0 +1,342 @@
+[
+  {
+    "id": "att_student_jordan_lee_event_hack-blue_1",
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "recruitmentEvent": {
+      "id": "event_hack-blue_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_jordan_lee_event_wolverine-ai-collective_1",
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "recruitmentEvent": {
+      "id": "event_wolverine-ai-collective_1"
+    },
+    "status": "Not Attended"
+  },
+  {
+    "id": "att_student_jordan_lee_event_maize-product-management-club_1",
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "recruitmentEvent": {
+      "id": "event_maize-product-management-club_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_jordan_lee_event_hack-blue_2",
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "recruitmentEvent": {
+      "id": "event_hack-blue_2"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_jordan_lee_event_arbor-ventures-society_1",
+    "student": {
+      "id": "student_jordan_lee"
+    },
+    "recruitmentEvent": {
+      "id": "event_arbor-ventures-society_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_priya_shah_event_maize-strategy-group_1",
+    "student": {
+      "id": "student_priya_shah"
+    },
+    "recruitmentEvent": {
+      "id": "event_maize-strategy-group_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_priya_shah_event_wolverine-impact-consulting_1",
+    "student": {
+      "id": "student_priya_shah"
+    },
+    "recruitmentEvent": {
+      "id": "event_wolverine-impact-consulting_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_priya_shah_event_wolverine-capital-partners_1",
+    "student": {
+      "id": "student_priya_shah"
+    },
+    "recruitmentEvent": {
+      "id": "event_wolverine-capital-partners_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_priya_shah_event_blue-maize-women-in-finance_1",
+    "student": {
+      "id": "student_priya_shah"
+    },
+    "recruitmentEvent": {
+      "id": "event_blue-maize-women-in-finance_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_priya_shah_event_maize-strategy-group_3",
+    "student": {
+      "id": "student_priya_shah"
+    },
+    "recruitmentEvent": {
+      "id": "event_maize-strategy-group_3"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_marcus_johnson_event_maize-solar-racing_1",
+    "student": {
+      "id": "student_marcus_johnson"
+    },
+    "recruitmentEvent": {
+      "id": "event_maize-solar-racing_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_marcus_johnson_event_wolverine-rocketry-lab_1",
+    "student": {
+      "id": "student_marcus_johnson"
+    },
+    "recruitmentEvent": {
+      "id": "event_wolverine-rocketry-lab_1"
+    },
+    "status": "Not Attended"
+  },
+  {
+    "id": "att_student_marcus_johnson_event_wolverine-rocketry-lab_2",
+    "student": {
+      "id": "student_marcus_johnson"
+    },
+    "recruitmentEvent": {
+      "id": "event_wolverine-rocketry-lab_2"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_sofia_ramirez_event_maize-mentors_1",
+    "student": {
+      "id": "student_sofia_ramirez"
+    },
+    "recruitmentEvent": {
+      "id": "event_maize-mentors_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_sofia_ramirez_event_medtech-design-team_1",
+    "student": {
+      "id": "student_sofia_ramirez"
+    },
+    "recruitmentEvent": {
+      "id": "event_medtech-design-team_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_sofia_ramirez_event_biotech-research-society_1",
+    "student": {
+      "id": "student_sofia_ramirez"
+    },
+    "recruitmentEvent": {
+      "id": "event_biotech-research-society_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_ethan_park_event_hack-blue_1",
+    "student": {
+      "id": "student_ethan_park"
+    },
+    "recruitmentEvent": {
+      "id": "event_hack-blue_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_ethan_park_event_hack-blue_2",
+    "student": {
+      "id": "student_ethan_park"
+    },
+    "recruitmentEvent": {
+      "id": "event_hack-blue_2"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_ethan_park_event_wolverine-ai-collective_1",
+    "student": {
+      "id": "student_ethan_park"
+    },
+    "recruitmentEvent": {
+      "id": "event_wolverine-ai-collective_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_aisha_mohammed_event_hack-blue_2",
+    "student": {
+      "id": "student_aisha_mohammed"
+    },
+    "recruitmentEvent": {
+      "id": "event_hack-blue_2"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_aisha_mohammed_event_maize-product-management-club_1",
+    "student": {
+      "id": "student_aisha_mohammed"
+    },
+    "recruitmentEvent": {
+      "id": "event_maize-product-management-club_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_mei_chen_event_hack-blue_1",
+    "student": {
+      "id": "student_mei_chen"
+    },
+    "recruitmentEvent": {
+      "id": "event_hack-blue_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_mei_chen_event_wolverine-ai-collective_1",
+    "student": {
+      "id": "student_mei_chen"
+    },
+    "recruitmentEvent": {
+      "id": "event_wolverine-ai-collective_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_grace_kim_event_hack-blue_1",
+    "student": {
+      "id": "student_grace_kim"
+    },
+    "recruitmentEvent": {
+      "id": "event_hack-blue_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_grace_kim_event_blue-water-robotics_1",
+    "student": {
+      "id": "student_grace_kim"
+    },
+    "recruitmentEvent": {
+      "id": "event_blue-water-robotics_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_noah_williams_event_hack-blue_2",
+    "student": {
+      "id": "student_noah_williams"
+    },
+    "recruitmentEvent": {
+      "id": "event_hack-blue_2"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_noah_williams_event_wolverine-rocketry-lab_1",
+    "student": {
+      "id": "student_noah_williams"
+    },
+    "recruitmentEvent": {
+      "id": "event_wolverine-rocketry-lab_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_liam_oconnor_event_maize-strategy-group_1",
+    "student": {
+      "id": "student_liam_oconnor"
+    },
+    "recruitmentEvent": {
+      "id": "event_maize-strategy-group_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_liam_oconnor_event_wolverine-capital-partners_1",
+    "student": {
+      "id": "student_liam_oconnor"
+    },
+    "recruitmentEvent": {
+      "id": "event_wolverine-capital-partners_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_hannah_goldberg_event_michigan-policy-debate-union_1",
+    "student": {
+      "id": "student_hannah_goldberg"
+    },
+    "recruitmentEvent": {
+      "id": "event_michigan-policy-debate-union_1"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_omar_haddad_event_medtech-design-team_1",
+    "student": {
+      "id": "student_omar_haddad"
+    },
+    "recruitmentEvent": {
+      "id": "event_medtech-design-team_1"
+    },
+    "status": "Not Attended"
+  },
+  {
+    "id": "att_student_chloe_martin_event_blue-notes-a-cappella_2",
+    "student": {
+      "id": "student_chloe_martin"
+    },
+    "recruitmentEvent": {
+      "id": "event_blue-notes-a-cappella_2"
+    },
+    "status": "Going"
+  },
+  {
+    "id": "att_student_arjun_patel_event_hack-blue_1",
+    "student": {
+      "id": "student_arjun_patel"
+    },
+    "recruitmentEvent": {
+      "id": "event_hack-blue_1"
+    },
+    "status": "Attended"
+  },
+  {
+    "id": "att_student_ben_carter_event_maize-strategy-group_1",
+    "student": {
+      "id": "student_ben_carter"
+    },
+    "recruitmentEvent": {
+      "id": "event_maize-strategy-group_1"
+    },
+    "status": "Attended"
+  }
+]

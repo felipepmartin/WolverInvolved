@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.RecruitmentEvent.schema.json",
+  "title": "Club.RecruitmentEvent",
+  "description": "A recruiting event hosted by a Club, such as a mass meeting or coffee chat. The inherited `name` is the event title.",
+  "x-c3-kind": "entity",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier (primary key)."
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name (inherited; meaning is given in the type description)."
+    },
+    "version": {
+      "type": "integer",
+      "description": "Optimistic-concurrency version, incremented on every write."
+    },
+    "club": {
+      "description": "Reference to Club (only id is required). The club hosting the event.",
+      "anyOf": [
+        {
+          "$ref": "Club.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "eventKind": {
+      "$ref": "Club.RecruitmentEvent.Kind.schema.json",
+      "description": "The event format."
+    },
+    "startTime": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the event starts."
+    },
+    "endTime": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the event ends."
+    },
+    "location": {
+      "type": "string",
+      "description": "Building and room, e.g. \"Michigan Union, Rogel Ballroom\"."
+    },
+    "description": {
+      "type": "string",
+      "description": "What happens at the event and what to bring."
+    },
+    "rsvpLink": {
+      "type": "string",
+      "description": "Optional external RSVP form for the event."
+    },
+    "capacity": {
+      "type": "integer",
+      "description": "Most students who can RSVP; empty means no limit."
+    },
+    "cancelled": {
+      "type": "boolean",
+      "description": "True when the club cancelled the event (Club.RecruitmentEvent.cancel). Cancelled events stay on calendars, marked cancelled, and no longer take RSVPs."
+    },
+    "attendees": {
+      "type": "array",
+      "items": {
+        "description": "Reference to StudentProfile.EventAttendance (only id is required).",
+        "anyOf": [
+          {
+            "$ref": "StudentProfile.EventAttendance.schema.json"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          }
+        ]
+      },
+      "description": "Read-only: the StudentProfile.EventAttendance rows whose recruitmentEvent points here. Students' RSVPs and attendance for this event.",
+      "readOnly": true
+    },
+    "rsvpCount": {
+      "type": "integer",
+      "description": "How many students RSVP'd (any attendance status).",
+      "readOnly": true,
+      "x-calc": "count(attendees)"
+    },
+    "meta": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Platform-maintained metadata.",
+      "properties": {
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "required": [
+    "club",
+    "startTime"
+  ]
+}

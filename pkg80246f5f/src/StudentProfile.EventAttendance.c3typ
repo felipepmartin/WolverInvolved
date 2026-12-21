@@ -1,0 +1,23 @@
+/**
+ * A student's RSVP and attendance confirmation for one {@link Club.RecruitmentEvent}.
+ */
+@db(index=['student', 'recruitmentEvent'])
+entity type StudentProfile.EventAttendance {
+  /**
+   * The student.
+   */
+  student: !StudentProfile
+  /**
+   * The event the student RSVP'd to.
+   */
+  recruitmentEvent: !Club.RecruitmentEvent
+  /**
+   * Whether the student is going, attended, or did not attend.
+   */
+  status: !string enum StudentProfile.EventAttendance.Status
+  /**
+   * True when the hosting club's recruiter set the attended / not-attended status at check-in. The club's check-in
+   * wins: students cannot change their attendance after the club confirmed it.
+   */
+  confirmedByClub: boolean
+}

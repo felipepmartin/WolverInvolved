@@ -1,0 +1,20 @@
+/**
+ * Settings for the AI features of the club recruiter portal, such as {@link Club#tagFitCheck}. Change them at runtime
+ * with `Club.RecruiterAiConfig.inst().setConfigValue('minUnrelatedTagsToWarn', 4)`.
+ */
+type Club.RecruiterAiConfig mixes Config, Singleton {
+
+  /**
+   * Config key of the {@link GenaiCore.Llm.Completion.Client} used for recruiter AI features.
+   */
+  completionClientKey: string = 'default-completions'
+  /**
+   * How many unrelated tags trigger the warning, regardless of how many tags the club has.
+   */
+  minUnrelatedTagsToWarn: int = 3
+  /**
+   * Share of a club's tags (0-1) that, when unrelated, triggers the warning even below
+   * {@link Club.RecruiterAiConfig#minUnrelatedTagsToWarn} (needs at least two unrelated tags).
+   */
+  unrelatedShareToWarn: double = 0.4
+}

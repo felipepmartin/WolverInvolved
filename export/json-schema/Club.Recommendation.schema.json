@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.Recommendation.schema.json",
+  "title": "Club.Recommendation",
+  "description": "A club recommended to a student, ranked by a blend of tag overlap and AI meaning similarity between the student's profile and the club's description. Returned by StudentProfile.recommendedClubs.",
+  "x-c3-kind": "value",
+  "type": "object",
+  "properties": {
+    "club": {
+      "description": "Reference to Club (only id is required). The recommended club.",
+      "anyOf": [
+        {
+          "$ref": "Club.schema.json"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "type": "number",
+      "description": "Combined ranking score, 0-1: Club.Recommendation.Config.tagWeight × tagScore + Club.Recommendation.Config.meaningWeight × meaningScore, plus a small boost for clubs that are recruiting."
+    },
+    "matchPercent": {
+      "type": "integer",
+      "description": "How well the club matches, 0-100, shown to the student."
+    },
+    "tagScore": {
+      "type": "number",
+      "description": "Share of the club's tags that match the student's interests, 0-1."
+    },
+    "meaningScore": {
+      "type": "number",
+      "description": "AI meaning similarity between the student's interests, major, and bio and the club's description and tags, scaled across all clubs so the closest club is 1 and the furthest is 0."
+    },
+    "matchedInterests": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "The student's interests that are also tags on this club."
+    },
+    "closestPassage": {
+      "type": "string",
+      "description": "The sentence from the club's description whose meaning is closest to the student's profile."
+    }
+  }
+}

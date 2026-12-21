@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "StudentProfile.ClubApplication.Status.schema.json",
+  "title": "StudentProfile.ClubApplication.Status",
+  "description": "Where a student is in a club's recruiting process.",
+  "x-c3-kind": "enum",
+  "type": "string",
+  "enum": [
+    "Saved",
+    "Applied",
+    "Interviewing",
+    "Offer",
+    "Accepted",
+    "Rejected"
+  ],
+  "x-enum-descriptions": {
+    "Saved": "Saved to the tracker; no application submitted yet.",
+    "Applied": "Application submitted.",
+    "Interviewing": "In interviews, case rounds, or coffee-chat rounds.",
+    "Offer": "Received an offer to join.",
+    "Accepted": "Accepted the offer and joined.",
+    "Rejected": "Not selected this cycle."
+  }
+}

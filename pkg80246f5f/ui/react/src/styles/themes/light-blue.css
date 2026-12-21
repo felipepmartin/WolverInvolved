@@ -1,0 +1,39 @@
+/*
+ * ARCHIVED THEME: "light blue, light-only" (Dec 8 2026). It is NOT imported anywhere.
+ *
+ * To switch back to it:
+ *   1. In src/globals.css, change `@import './styles/wolverine-theme.css';`
+ *      to `@import './styles/themes/light-blue.css';`
+ *   2. In src/components/SideNav/SideNav.tsx, set SHOW_THEME_TOGGLE = false
+ *      (this theme has no dark-mode values, so the toggle should be hidden).
+ *
+ * Design: very light blue page (#f4f8fd), white cards, blue-tinted neutrals and borders,
+ * Michigan blue accents, maize highlights.
+ */
+:root {
+  /* Accent → Michigan blues */
+  --c3-style-basic-bg-accent-inverse: #00274c; /* solid accent buttons */
+  --c3-style-basic-fg-accent: #2f65a7; /* accent text, links, focus */
+  --c3-style-basic-bg-accent: #edf3fb; /* pale blue tint */
+  --c3-style-basic-bg-selected: rgb(47 101 167 / 10%);
+  --c3-style-shadow-ring-accent: rgb(47 101 167 / 45%);
+
+  /* Light surfaces: very light blue page, white cards, blue-tinted neutrals */
+  --c3-style-basic-bg-page: #f4f8fd;
+  --c3-style-basic-bg-primary: #ffffff;
+  --c3-style-basic-bg-secondary: #eef3f9;
+  --c3-style-basic-border-border: #dde5ef;
+
+  /* Brand tokens */
+  --wv-blue: #00274c;
+  --wv-blue-mid: #2f65a7;
+  --wv-blue-soft: #edf3fb;
+  --wv-maize: #ffcb05;
+  --wv-maize-soft: #fff6d1;
+  --wv-maize-ink: #6b5200;
+
+  /* Fixed brand colors for artwork (the Maizy avatar); the same in light and dark mode. */
+  --wv-brand-blue: #00274c;
+  --wv-brand-maize: #ffcb05;
+  --wv-brand-cream: #fff3c4;
+}

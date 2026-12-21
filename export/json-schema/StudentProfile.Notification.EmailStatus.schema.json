@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "StudentProfile.Notification.EmailStatus.schema.json",
+  "title": "StudentProfile.Notification.EmailStatus",
+  "description": "Whether a StudentProfile.Notification was also emailed, and if not, why.",
+  "x-c3-kind": "enum",
+  "type": "string",
+  "enum": [
+    "Sent",
+    "Sent to Test Inbox",
+    "Simulated",
+    "In-App Only",
+    "No Interest Shown",
+    "Student Settings",
+    "No Email Address",
+    "Failed"
+  ],
+  "x-enum-descriptions": {
+    "Sent": "Emailed to the student.",
+    "Sent to Test Inbox": "Would have been emailed; sent to the test inbox instead (Club.EmailConfig.Delivery.TEST_INBOX).",
+    "Simulated": "Would have been emailed; email is simulated (Club.EmailConfig.Delivery.SIMULATE).",
+    "In-App Only": "The club posted it in WolverInvolved only.",
+    "No Interest Shown": "Not emailed: the student has not saved the club or RSVP'd to its events.",
+    "Student Settings": "Not emailed: the student's StudentProfile.clubEmailPreference does not allow it.",
+    "No Email Address": "Not emailed: the student has no email address.",
+    "Failed": "Emailing failed; see Club.OutreachMessage.emailError."
+  }
+}

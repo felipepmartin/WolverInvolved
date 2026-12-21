@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.EmailConfig.Delivery.schema.json",
+  "title": "Club.EmailConfig.Delivery",
+  "description": "How club messages are emailed (Club.EmailConfig.delivery).",
+  "x-c3-kind": "enum",
+  "type": "string",
+  "enum": [
+    "Simulate",
+    "Test Inbox",
+    "Live"
+  ],
+  "x-enum-descriptions": {
+    "Simulate": "Record who would be emailed, but send nothing.",
+    "Test Inbox": "Send one test email per message to Club.EmailConfig.testInbox (or the signed-in user), showing the first recipient's version and the list of students who would be emailed. Safe for demo data.",
+    "Live": "Email each student at their own address."
+  }
+}

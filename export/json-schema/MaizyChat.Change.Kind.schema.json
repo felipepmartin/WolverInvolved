@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "MaizyChat.Change.Kind.schema.json",
+  "title": "MaizyChat.Change.Kind",
+  "description": "What kind of change Maizy made, which decides where it shows up in the app.",
+  "x-c3-kind": "enum",
+  "type": "string",
+  "enum": [
+    "Tracker Updated",
+    "Tracker Removed",
+    "Event Attendance",
+    "Profile Interests",
+    "Club Profile",
+    "Club Event",
+    "Candidate",
+    "Outreach Draft"
+  ],
+  "x-enum-descriptions": {
+    "Tracker Updated": "Saved a club, changed its status, or added a note. Visible on the club in the Application Tracker.",
+    "Tracker Removed": "Removed a club from the tracker. The club is still visible in Discover Clubs.",
+    "Event Attendance": "RSVP'd, confirmed attendance, or cleared an RSVP for an event. Visible on the Calendar.",
+    "Profile Interests": "Changed the student's profile interests. Visible on My Profile.",
+    "Club Profile": "Recruiter chat: saved changes to the club profile. Visible on the recruiter Club Profile page.",
+    "Club Event": "Recruiter chat: created, updated, or cancelled one of the club's events. Visible on the recruiter Calendar.",
+    "Candidate": "Recruiter chat: changed a candidate's pipeline stage, pushed a status to the student, or added a private note. Visible on the candidate in Candidates.",
+    "Outreach Draft": "Recruiter chat: wrote a message draft (MaizyChat.Change.outreach). Nothing is sent; the recruiter opens the draft on the Outreach page to review and send it."
+  }
+}

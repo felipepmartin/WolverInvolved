@@ -1,0 +1,22 @@
+/**
+ * The distinct tags used across all {@link Club}s, grouped by category. Returned by {@link Club#tagCatalog}.
+ */
+type Club.TagCatalog {
+  /**
+   * Every distinct {@link Club#clubTypes} value, sorted.
+   */
+  clubTypes: [string]
+  /**
+   * Every distinct {@link Club#genres} value, sorted.
+   */
+  genres: [string]
+  /**
+   * Every distinct {@link Club#themes} value, sorted.
+   */
+  themes: [string]
+  /**
+   * The University of Michigan schools and colleges a club can be affiliated with ({@link Club#schoolAffiliations}),
+   * whether or not any club uses them yet, plus any other affiliation a club entered; sorted.
+   */
+  schoolAffiliations: [string]
+}

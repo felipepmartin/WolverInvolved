@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "Club.TagFitCheck.schema.json",
+  "title": "Club.TagFitCheck",
+  "description": "The result of an AI review of the tags a recruiter chose for their club. Returned by Club.tagFitCheck.",
+  "x-c3-kind": "value",
+  "type": "object",
+  "properties": {
+    "tagCount": {
+      "type": "integer",
+      "description": "How many tags were reviewed."
+    },
+    "unrelatedTags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags that do not seem to describe what the club does or who it is for."
+    },
+    "warn": {
+      "type": "boolean",
+      "description": "True when enough tags seem unrelated that the recruiter should be warned before saving."
+    },
+    "checked": {
+      "type": "boolean",
+      "description": "False when the AI review could not run; Club.TagFitCheck.message says why."
+    },
+    "message": {
+      "type": "string",
+      "description": "A short explanation to show the recruiter."
+    }
+  }
+}

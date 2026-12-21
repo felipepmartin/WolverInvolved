@@ -1,0 +1,21 @@
+/**
+ * A recruitment contact a {@link Club} publishes: either a general inbox or a specific board member.
+ */
+entity type Club.Contact {
+  /**
+   * The club this contact belongs to.
+   */
+  club: !Club
+  /**
+   * Whether this is a shared inbox ({@link Club.Contact.Kind#GENERAL}) or a person ({@link Club.Contact.Kind#PERSON}).
+   */
+  contactKind: !string enum Club.Contact.Kind
+  /**
+   * The person's board position or the inbox purpose, e.g. "VP of Recruitment" or "Recruitment Inbox".
+   */
+  contactRole: string
+  /**
+   * Email address students should use for recruitment questions.
+   */
+  email: !string
+}

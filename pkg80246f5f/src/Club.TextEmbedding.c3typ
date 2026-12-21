@@ -1,0 +1,29 @@
+/**
+ * An AI embedding (a vector that captures meaning) of part of a {@link Club}'s profile, used to match students to
+ * clubs by meaning. Maintained by {@link Club#refreshEmbeddings}; do not edit by hand.
+ */
+@db(index=['club'])
+entity type Club.TextEmbedding {
+  /**
+   * The club this embedding describes.
+   */
+  club: !Club
+  /**
+   * 0 for the club's whole profile (name, description, and tags); 1 and up for each sentence of the description,
+   * in order.
+   */
+  chunkIndex: !int
+  /**
+   * The exact text that was embedded.
+   */
+  content: !string
+  /**
+   * The embedding vector, stored as a JSON array of numbers, e.g. "[0.012, -0.034, ...]".
+   */
+  embedding: !string
+  /**
+   * Fingerprint of the club text and embedding client used, so {@link Club#refreshEmbeddings} can skip clubs that
+   * have not changed.
+   */
+  sourceHash: !string
+}

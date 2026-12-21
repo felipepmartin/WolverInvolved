@@ -1,0 +1,58 @@
+/**
+ * A recruiting event hosted by a {@link Club}, such as a mass meeting or coffee chat. The inherited `name` is the event title.
+ */
+@db(index=['startTime'])
+entity type Club.RecruitmentEvent {
+  /**
+   * The club hosting the event.
+   */
+  club: !Club
+  /**
+   * The event format.
+   */
+  eventKind: string enum Club.RecruitmentEvent.Kind
+  /**
+   * When the event starts.
+   */
+  startTime: !datetime
+  /**
+   * When the event ends.
+   */
+  endTime: datetime
+  /**
+   * Building and room, e.g. "Michigan Union, Rogel Ballroom".
+   */
+  location: string
+  /**
+   * What happens at the event and what to bring.
+   */
+  description: string
+  /**
+   * Optional external RSVP form for the event.
+   */
+  rsvpLink: string
+  /**
+   * Most students who can RSVP; empty means no limit.
+   */
+  capacity: int
+  /**
+   * True when the club cancelled the event ({@link Club.RecruitmentEvent#cancel}). Cancelled events stay on calendars,
+   * marked cancelled, and no longer take RSVPs.
+   */
+  cancelled: boolean
+  /**
+   * Students' RSVPs and attendance for this event.
+   */
+  attendees: [StudentProfile.EventAttendance](recruitmentEvent)
+  /**
+   * How many students RSVP'd (any attendance status).
+   */
+  rsvpCount: int calc count(attendees)
+
+  /**
+   * Cancels the event and notifies every student who RSVP'd, in WolverInvolved and by email when `sendEmail` is true
+   * and they allow it. `note` is added to the message, e.g. "We'll reschedule after finals". Returns the message sent,
+   * or null when nobody had RSVP'd.
+   */
+  cancel: member function(note: string, sendEmail: boolean): Club.OutreachMessage py
+}
