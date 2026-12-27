@@ -1,0 +1,41 @@
+/*
+ * WolverInvolved brand layer — University of Michigan maize & blue on a light,
+ * airy surface. Overrides the accent tokens for light mode only (dark mode keeps
+ * the design-system defaults) and adds a few brand tokens used by the app.
+ *
+ * An alternate light-only "light blue" theme is archived in ./themes/light-blue.css
+ * (see the instructions at the top of that file to switch to it).
+ */
+:root:not(.dark) {
+  /* Accent → Michigan blues */
+  --c3-style-basic-bg-accent-inverse: #00274c; /* solid accent buttons */
+  --c3-style-basic-fg-accent: #2f65a7; /* accent text, links, focus */
+  --c3-style-basic-bg-accent: #edf3fb; /* pale blue tint */
+  --c3-style-basic-bg-selected: rgb(47 101 167 / 10%);
+  --c3-style-shadow-ring-accent: rgb(47 101 167 / 45%);
+  --c3-style-basic-bg-page: #f9fafc;
+
+  /* Brand tokens */
+  --wv-blue: #00274c;
+  --wv-blue-mid: #2f65a7;
+  --wv-blue-soft: #edf3fb;
+  --wv-maize: #ffcb05;
+  --wv-maize-soft: #fff6d1;
+  --wv-maize-ink: #6b5200;
+}
+
+.dark {
+  --wv-blue: #9fc3f0;
+  --wv-blue-mid: #9fc3f0;
+  --wv-blue-soft: rgb(47 101 167 / 25%);
+  --wv-maize: #ffcb05;
+  --wv-maize-soft: rgb(255 203 5 / 18%);
+  --wv-maize-ink: #ffdf6b;
+}
+
+/* Fixed brand colors for artwork (the Maizy avatar); the same in light and dark mode. */
+:root {
+  --wv-brand-blue: #00274c;
+  --wv-brand-maize: #ffcb05;
+  --wv-brand-cream: #fff3c4;
+}

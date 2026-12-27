@@ -1,0 +1,724 @@
+[
+  {
+    "id": "club_maize-strategy-group",
+    "name": "Maize Strategy Group",
+    "synopsis": "Maize Strategy Group is a student-run management consulting organization that delivers semester-long strategy engagements for Fortune 500 companies, high-growth startups, and Ann Arbor nonprofits. Recent projects include a market-entry analysis for a Midwest healthcare system, a pricing strategy for a consumer tech startup, and an operations review for a local food bank. Teams of five analysts work under a project manager and present final recommendations directly to client executives.\n\nNew analysts complete a six-week case bootcamp covering frameworks, market sizing, Excel modeling, and slide writing before they are staffed. Expect about 8 to 10 hours a week, including a Thursday general meeting. Recruiting runs in early winter: mass meeting, coffee chats, a written application, then two rounds of case interviews. No business background is required; we look for structured thinking, curiosity, and teamwork.",
+    "clubTypes": [
+      "Consulting"
+    ],
+    "genres": [
+      "Business"
+    ],
+    "themes": [
+      "Strategy",
+      "Leadership"
+    ],
+    "schoolAffiliations": [
+      "Ross"
+    ],
+    "recruitingStatus": "Upcoming",
+    "memberCount": 45,
+    "meetingInfo": "Thursdays 7pm, Ross R1240",
+    "websiteUrl": "https://maize-strategy-group.org",
+    "instagramUrl": "https://instagram.com/maizestrategygroup",
+    "linkedinUrl": "https://www.linkedin.com/company/maize-strategy-group",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/maize-strategy-group",
+    "applicationLink": "https://forms.gle/maize-strategy-group-application",
+    "applicationOpens": "2027-01-08T09:00:00-05:00",
+    "applicationDeadline": "2027-01-29T23:59:00-05:00",
+    "interviewRounds": [
+      "First-round case",
+      "Final-round case"
+    ]
+  },
+  {
+    "id": "club_diag-consulting-partners",
+    "name": "Diag Consulting Partners",
+    "synopsis": "Diag Consulting Partners provides pro bono consulting to small businesses and family-owned shops across Southeast Michigan. Our engagements focus on data-driven operations and growth: building sales dashboards, analyzing customer data, redesigning inventory processes, and creating marketing plans that small teams can actually run. Members leave with real client deliverables and hands-on experience with Excel, SQL, and Tableau.\n\nWe welcome students from every school and major, and our new member training includes a crash course in data analysis for business. The commitment is about 6 hours a week with a Monday evening meeting. Applications open in December and include a short written response followed by a behavioral and mini-case interview. We value students who want to make a tangible difference for local entrepreneurs.",
+    "clubTypes": [
+      "Consulting"
+    ],
+    "genres": [
+      "Business"
+    ],
+    "themes": [
+      "Strategy",
+      "Data Science"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 38,
+    "meetingInfo": "Mondays 8pm, Michigan Union 2210",
+    "websiteUrl": "https://diag-consulting-partners.org",
+    "instagramUrl": "https://instagram.com/diagconsultingpartners",
+    "linkedinUrl": "https://www.linkedin.com/company/diag-consulting-partners",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/diag-consulting-partners",
+    "applicationLink": "https://forms.gle/diag-consulting-partners-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-24T23:59:00-05:00",
+    "interviewRounds": [
+      "Case interview",
+      "Partner interview"
+    ]
+  },
+  {
+    "id": "club_wolverine-impact-consulting",
+    "name": "Wolverine Impact Consulting",
+    "synopsis": "Wolverine Impact Consulting partners with mission-driven organizations such as nonprofits, social enterprises, and community foundations to help them grow their impact. Teams help clients measure program outcomes, plan fundraising strategies, evaluate expansion opportunities, and build sustainability plans. Past clients include a Detroit youth literacy program, a clean-energy cooperative, and a refugee resettlement agency.\n\nWIC is a great fit for students who care about social impact, sustainability, and public service and want to build consulting skills along the way. Members commit roughly 6 to 8 hours a week, and every new consultant is paired with a senior mentor. Recruiting includes a mass meeting, a written application about an issue you care about, and a conversational case interview focused on a nonprofit scenario.",
+    "clubTypes": [
+      "Consulting"
+    ],
+    "genres": [
+      "Business",
+      "Service"
+    ],
+    "themes": [
+      "Social Impact",
+      "Sustainability"
+    ],
+    "schoolAffiliations": [
+      "Ford School"
+    ],
+    "recruitingStatus": "Upcoming",
+    "memberCount": 32,
+    "meetingInfo": "Wednesdays 7pm, Weill Hall 1110",
+    "websiteUrl": "https://wolverine-impact-consulting.org",
+    "instagramUrl": "https://instagram.com/wolverineimpactconsulting",
+    "linkedinUrl": "https://www.linkedin.com/company/wolverine-impact-consulting",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/wolverine-impact-consulting",
+    "applicationLink": "https://forms.gle/wolverine-impact-consulting-application",
+    "applicationOpens": "2027-01-10T09:00:00-05:00",
+    "applicationDeadline": "2027-02-02T23:59:00-05:00"
+  },
+  {
+    "id": "club_wolverine-capital-partners",
+    "name": "Wolverine Capital Partners",
+    "synopsis": "Wolverine Capital Partners is a student-managed investment fund that researches, pitches, and manages a real equity portfolio. Analysts join one of five sector teams (technology, healthcare, consumer, industrials, and financials) and build discounted cash flow models, comparable company analyses, and written investment theses. Each semester, teams pitch their best ideas to a portfolio committee of senior members and alumni.\n\nThe program is built for students interested in investment banking, equity research, or asset management, and it teaches accounting and valuation from the ground up. Expect 8 to 12 hours a week during pitch season. Recruiting includes a technical finance workshop, coffee chats with sector heads, a written stock pitch, and a final interview covering markets and basic valuation.",
+    "clubTypes": [
+      "Investment"
+    ],
+    "genres": [
+      "Business"
+    ],
+    "themes": [
+      "Finance",
+      "Leadership"
+    ],
+    "schoolAffiliations": [
+      "Ross"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 60,
+    "meetingInfo": "Tuesdays 7pm, Ross R2230",
+    "websiteUrl": "https://wolverine-capital-partners.org",
+    "instagramUrl": "https://instagram.com/wolverinecapitalpartners",
+    "linkedinUrl": "https://www.linkedin.com/company/wolverine-capital-partners",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/wolverine-capital-partners",
+    "applicationLink": "https://forms.gle/wolverine-capital-partners-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-26T23:59:00-05:00",
+    "interviewRounds": [
+      "Behavioral",
+      "Technical",
+      "Superday"
+    ]
+  },
+  {
+    "id": "club_arbor-value-fund",
+    "name": "Arbor Value Fund",
+    "synopsis": "Arbor Value Fund is a small, discussion-driven investing club focused on long-horizon fundamental research in the tradition of value investing. Members read annual shareholder letters, study classic case studies, and debate what makes a durable business. Each member writes one in-depth investment memo per semester on a company of their choice and presents it to the group.\n\nThe club is relaxed and welcoming, with no prior finance experience needed. It is a good fit for curious readers who enjoy thinking about business quality, competitive advantage, and long-term decision making. We meet Sunday afternoons for about 90 minutes. Membership is rolling: come to any meeting and you can join after attending two sessions.",
+    "clubTypes": [
+      "Investment"
+    ],
+    "genres": [
+      "Business"
+    ],
+    "themes": [
+      "Finance"
+    ],
+    "recruitingStatus": "Rolling",
+    "memberCount": 25,
+    "meetingInfo": "Sundays 4pm, Shapiro Library 2nd Floor",
+    "websiteUrl": "https://arbor-value-fund.org",
+    "instagramUrl": "https://instagram.com/arborvaluefund",
+    "linkedinUrl": "https://www.linkedin.com/company/arbor-value-fund",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/arbor-value-fund",
+    "applicationLink": "https://maizepages.umich.edu/organization/arbor-value-fund"
+  },
+  {
+    "id": "club_blue-maize-women-in-finance",
+    "name": "Blue & Maize Women in Finance",
+    "synopsis": "Blue & Maize Women in Finance is a community for women and non-binary students exploring careers in finance, from investment banking and sales and trading to corporate finance and fintech. We run small mentorship circles that pair underclassmen with upperclassmen who have completed internships, host technical recruiting prep, and organize firm treks to Chicago and New York.\n\nMembers gain a supportive network, practical interview preparation, and direct connections to alumni at leading firms. Students of every major and year are welcome, including those who are just curious about finance. The commitment is flexible, about 3 to 5 hours a week. Applications are short and focus on your goals; there are no technical interviews.",
+    "clubTypes": [
+      "Investment",
+      "Professional Development"
+    ],
+    "genres": [
+      "Business"
+    ],
+    "themes": [
+      "Finance",
+      "Women in Business",
+      "Mentorship"
+    ],
+    "schoolAffiliations": [
+      "Ross"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 80,
+    "meetingInfo": "Every other Thursday 6pm, Ross R1220",
+    "websiteUrl": "https://blue-maize-women-in-finance.org",
+    "instagramUrl": "https://instagram.com/bluemaizewomeninfinance",
+    "linkedinUrl": "https://www.linkedin.com/company/blue-maize-women-in-finance",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/blue-maize-women-in-finance",
+    "applicationLink": "https://forms.gle/blue-maize-women-in-finance-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-31T23:59:00-05:00"
+  },
+  {
+    "id": "club_hack-blue",
+    "name": "Hack Blue",
+    "synopsis": "Hack Blue builds software for campus organizations, local nonprofits, and early-stage startups. Members work in agile teams of five led by an experienced project lead and ship real products from start to finish: web apps in React and TypeScript, Python back ends, mobile apps, and the occasional machine learning feature. Recent projects include a volunteer scheduling app for a food pantry and an AI-powered study tool for a campus tutoring center.\n\nHack Blue is a great fit for students who love building side projects and want to grow as engineers. Beginners join our onboarding track, which covers Git, React, APIs, and deployment. Expect 6 to 8 hours a week, with Friday team syncs. Recruiting includes a mass meeting, coffee chats, a short application with an optional portfolio link, and a friendly technical conversation rather than a whiteboard interview.",
+    "clubTypes": [
+      "Development"
+    ],
+    "genres": [
+      "Technology",
+      "Engineering"
+    ],
+    "themes": [
+      "AI",
+      "Startups",
+      "Design"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 120,
+    "meetingInfo": "Fridays 6pm, Bob and Betty Beyster Building 1670",
+    "websiteUrl": "https://hack-blue.org",
+    "instagramUrl": "https://instagram.com/hackblue",
+    "linkedinUrl": "https://www.linkedin.com/company/hack-blue",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/hack-blue",
+    "applicationLink": "https://forms.gle/hack-blue-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-25T23:59:00-05:00",
+    "interviewRounds": [
+      "Coffee chat",
+      "Technical interview",
+      "Team fit"
+    ]
+  },
+  {
+    "id": "club_diag-dev-studio",
+    "name": "Diag Dev Studio",
+    "synopsis": "Diag Dev Studio is a design and development studio that builds websites and apps for Ann Arbor nonprofits and community groups. Designers and developers work side by side from user research and wireframes through visual design, development, and launch. Our studio culture emphasizes user-centered design, accessibility, and social impact.\n\nThe studio welcomes both designers (Figma, UX research, branding) and developers (HTML, CSS, JavaScript, React). It is a great place to build a portfolio that shows real-world work for real clients. The commitment is about 5 hours a week with a Wednesday studio night. Applications open at the start of winter term and ask for a short portfolio or a description of something you have designed or built.",
+    "clubTypes": [
+      "Development"
+    ],
+    "genres": [
+      "Technology",
+      "Service"
+    ],
+    "themes": [
+      "Social Impact",
+      "Design"
+    ],
+    "recruitingStatus": "Upcoming",
+    "memberCount": 40,
+    "meetingInfo": "Wednesdays 7pm, Duderstadt Center 1180",
+    "websiteUrl": "https://diag-dev-studio.org",
+    "instagramUrl": "https://instagram.com/diagdevstudio",
+    "linkedinUrl": "https://www.linkedin.com/company/diag-dev-studio",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/diag-dev-studio",
+    "applicationLink": "https://forms.gle/diag-dev-studio-application",
+    "applicationOpens": "2027-01-06T09:00:00-05:00",
+    "applicationDeadline": "2027-01-30T23:59:00-05:00"
+  },
+  {
+    "id": "club_wolverine-ai-collective",
+    "name": "Wolverine AI Collective",
+    "synopsis": "Wolverine AI Collective brings together students exploring machine learning and artificial intelligence. We run weekly paper reading groups on topics like large language models and computer vision, field Kaggle competition teams, and partner with faculty labs on applied AI research projects. Members also lead hands-on workshops on building chatbots, training neural networks, and deploying models.\n\nThe collective is open to students of all experience levels, from those writing their first Python script to graduate researchers. Project teams expect about 6 hours a week, while reading groups are a lighter commitment. Applications for project teams open in December and include a short questionnaire about your interests and any coding or data science experience.",
+    "clubTypes": [
+      "Development",
+      "Research"
+    ],
+    "genres": [
+      "Technology",
+      "Science"
+    ],
+    "themes": [
+      "AI",
+      "Data Science"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 95,
+    "meetingInfo": "Thursdays 7pm, Bob and Betty Beyster Building 1620",
+    "websiteUrl": "https://wolverine-ai-collective.org",
+    "instagramUrl": "https://instagram.com/wolverineaicollective",
+    "linkedinUrl": "https://www.linkedin.com/company/wolverine-ai-collective",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/wolverine-ai-collective",
+    "applicationLink": "https://forms.gle/wolverine-ai-collective-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-02-05T23:59:00-05:00"
+  },
+  {
+    "id": "club_maize-data-science-society",
+    "name": "Maize Data Science Society",
+    "synopsis": "Maize Data Science Society is a hands-on community for students who want to learn and practice data science. We host weekly workshops on Python, pandas, SQL, visualization, and machine learning, run a winter datathon with sponsor-provided datasets, and bring in speakers from tech, sports analytics, healthcare, and finance.\n\nNo experience is needed, and many members come from non-technical majors. The workshops build from fundamentals, so you can join at any point in the semester. Members typically spend 2 to 4 hours a week. Membership is rolling; sign up on Maize Pages and come to any Tuesday workshop.",
+    "clubTypes": [
+      "Development",
+      "Research"
+    ],
+    "genres": [
+      "Technology",
+      "Science"
+    ],
+    "themes": [
+      "Data Science",
+      "AI"
+    ],
+    "schoolAffiliations": [
+      "LSA"
+    ],
+    "recruitingStatus": "Rolling",
+    "memberCount": 70,
+    "meetingInfo": "Tuesdays 6pm, Weiser Hall 10th Floor",
+    "websiteUrl": "https://maize-data-science-society.org",
+    "instagramUrl": "https://instagram.com/maizedatasciencesociety",
+    "linkedinUrl": "https://www.linkedin.com/company/maize-data-science-society",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/maize-data-science-society",
+    "applicationLink": "https://maizepages.umich.edu/organization/maize-data-science-society"
+  },
+  {
+    "id": "club_maize-solar-racing",
+    "name": "Maize Solar Racing",
+    "synopsis": "Maize Solar Racing designs, builds, and races solar-powered vehicles in national and international competitions. The team is organized into mechanical, electrical, aerodynamics, race strategy, and business subteams, and members work on everything from carbon fiber body panels and battery systems to telemetry software and sponsor relations. The current car is being built for next summer's cross-country challenge.\n\nThe team is ideal for engineers who want hands-on build experience, but business, design, and computer science students play key roles too. First-year students are encouraged to apply. Expect 10 or more hours a week, including Saturday shop sessions. Recruiting starts with the winter mass meeting, followed by a subteam application and a short conversation with the subteam lead.",
+    "clubTypes": [
+      "Project Team"
+    ],
+    "genres": [
+      "Engineering"
+    ],
+    "themes": [
+      "Sustainability",
+      "Design"
+    ],
+    "schoolAffiliations": [
+      "College of Engineering"
+    ],
+    "recruitingStatus": "Upcoming",
+    "memberCount": 110,
+    "meetingInfo": "Saturdays 10am, Wilson Student Team Project Center",
+    "websiteUrl": "https://maize-solar-racing.org",
+    "instagramUrl": "https://instagram.com/maizesolarracing",
+    "linkedinUrl": "https://www.linkedin.com/company/maize-solar-racing",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/maize-solar-racing",
+    "applicationLink": "https://forms.gle/maize-solar-racing-application",
+    "applicationOpens": "2027-01-07T09:00:00-05:00",
+    "applicationDeadline": "2027-01-28T23:59:00-05:00"
+  },
+  {
+    "id": "club_wolverine-rocketry-lab",
+    "name": "Wolverine Rocketry Lab",
+    "synopsis": "Wolverine Rocketry Lab designs, builds, and launches high-powered rockets for the Spaceport America Cup and regional launches. Subteams cover propulsion, structures, avionics, recovery, and payload, and members get hands-on experience with CAD, composite layups, flight computers, and simulation. Last year's rocket reached 10,000 feet with a student-designed payload.\n\nThe lab welcomes aerospace and mechanical engineering students as well as anyone excited about space and design. We provide training in SolidWorks and machining, so no prior experience is required. Expect about 8 hours a week, with Sunday build sessions. Recruiting includes an info session, a short application describing your interests, and a hands-on CAD workshop.",
+    "clubTypes": [
+      "Project Team"
+    ],
+    "genres": [
+      "Engineering",
+      "Science"
+    ],
+    "themes": [
+      "Aerospace",
+      "Design"
+    ],
+    "schoolAffiliations": [
+      "College of Engineering"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 85,
+    "meetingInfo": "Sundays 1pm, Francois-Xavier Bagnoud Building",
+    "websiteUrl": "https://wolverine-rocketry-lab.org",
+    "instagramUrl": "https://instagram.com/wolverinerocketrylab",
+    "linkedinUrl": "https://www.linkedin.com/company/wolverine-rocketry-lab",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/wolverine-rocketry-lab",
+    "applicationLink": "https://forms.gle/wolverine-rocketry-lab-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-27T23:59:00-05:00"
+  },
+  {
+    "id": "club_blue-water-robotics",
+    "name": "Blue Water Robotics",
+    "synopsis": "Blue Water Robotics builds autonomous underwater vehicles for the international RoboSub competition. The work combines mechanical design, embedded systems, sensor fusion, and computer vision so the robot can navigate, identify targets, and complete tasks on its own. Members test the vehicle at weekly pool sessions and iterate on hardware and software throughout the year.\n\nThe team is a great fit for students interested in robotics, AI, controls, or electrical engineering. Software members work in C++, Python, and ROS, while hardware members design waterproof enclosures and circuit boards. Expect 8 to 10 hours a week. Applications open in December and include a short interview with a subteam lead.",
+    "clubTypes": [
+      "Project Team"
+    ],
+    "genres": [
+      "Engineering",
+      "Technology"
+    ],
+    "themes": [
+      "Robotics",
+      "AI"
+    ],
+    "schoolAffiliations": [
+      "College of Engineering"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 65,
+    "meetingInfo": "Thursdays 7pm, Ford Motor Company Robotics Building",
+    "websiteUrl": "https://blue-water-robotics.org",
+    "instagramUrl": "https://instagram.com/bluewaterrobotics",
+    "linkedinUrl": "https://www.linkedin.com/company/blue-water-robotics",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/blue-water-robotics",
+    "applicationLink": "https://forms.gle/blue-water-robotics-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-30T23:59:00-05:00"
+  },
+  {
+    "id": "club_medtech-design-team",
+    "name": "MedTech Design Team",
+    "synopsis": "MedTech Design Team works with Michigan Medicine clinicians to prototype medical devices that solve real problems on the hospital floor. Each project starts with clinical shadowing to identify an unmet need, then moves through concept design, prototyping, and testing. Recent projects include a safer IV line organizer, a pediatric breathing exercise device, and a low-cost splint for global health settings.\n\nThe team is ideal for students interested in healthcare, biomedical engineering, design, and patient care, and it welcomes pre-med and public health students alongside engineers. Members gain experience with human-centered design, 3D printing, and regulatory basics. Expect about 6 hours a week. Applications open in January and include short essays about a healthcare problem you care about.",
+    "clubTypes": [
+      "Project Team"
+    ],
+    "genres": [
+      "Engineering",
+      "Health"
+    ],
+    "themes": [
+      "Healthcare",
+      "Design"
+    ],
+    "schoolAffiliations": [
+      "College of Engineering",
+      "Medical School"
+    ],
+    "recruitingStatus": "Upcoming",
+    "memberCount": 50,
+    "meetingInfo": "Mondays 7pm, Lurie Biomedical Engineering Building",
+    "websiteUrl": "https://medtech-design-team.org",
+    "instagramUrl": "https://instagram.com/medtechdesignteam",
+    "linkedinUrl": "https://www.linkedin.com/company/medtech-design-team",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/medtech-design-team",
+    "applicationLink": "https://forms.gle/medtech-design-team-application",
+    "applicationOpens": "2027-01-08T09:00:00-05:00",
+    "applicationDeadline": "2027-02-01T23:59:00-05:00"
+  },
+  {
+    "id": "club_arbor-ventures-society",
+    "name": "Arbor Ventures Society",
+    "synopsis": "Arbor Ventures Society supports student founders and future venture capitalists. We run a semester-long startup accelerator with mentorship and pitch practice, host pitch competitions with cash prizes, and operate a venture fellows program in which members source and evaluate startups alongside local VC firms.\n\nWhether you have a startup idea, want to join an early-stage company, or are curious about venture capital, there is a place for you. Members develop skills in product thinking, market analysis, and pitching. The commitment is about 4 to 6 hours a week. Applications are open now and include a short written response about an idea or startup you admire.",
+    "clubTypes": [
+      "Entrepreneurship"
+    ],
+    "genres": [
+      "Business",
+      "Technology"
+    ],
+    "themes": [
+      "Startups",
+      "Leadership"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 55,
+    "meetingInfo": "Tuesdays 8pm, Michigan Union 3100",
+    "websiteUrl": "https://arbor-ventures-society.org",
+    "instagramUrl": "https://instagram.com/arborventuressociety",
+    "linkedinUrl": "https://www.linkedin.com/company/arbor-ventures-society",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/arbor-ventures-society",
+    "applicationLink": "https://forms.gle/arbor-ventures-society-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-29T23:59:00-05:00"
+  },
+  {
+    "id": "club_maize-product-management-club",
+    "name": "Maize Product Management Club",
+    "synopsis": "Maize Product Management Club prepares students for product management careers. Members complete product teardowns of popular apps, run design sprints, and work on product case studies with mentors who are PMs at leading tech companies. Our PM fellowship pairs each fellow with a mentor for a semester-long product project, from user research through a polished product spec.\n\nThe club welcomes students from computer science, business, design, and any other major who are interested in technology, user experience, and startups. Expect about 4 to 5 hours a week. Recruiting includes an info session, a written product case, and a product sense interview that focuses on how you think about users and tradeoffs.",
+    "clubTypes": [
+      "Product & Marketing"
+    ],
+    "genres": [
+      "Business",
+      "Technology"
+    ],
+    "themes": [
+      "Design",
+      "Startups",
+      "Leadership"
+    ],
+    "schoolAffiliations": [
+      "Ross",
+      "School of Information"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 75,
+    "meetingInfo": "Wednesdays 6pm, Ross R0230",
+    "websiteUrl": "https://maize-product-management-club.org",
+    "instagramUrl": "https://instagram.com/maizeproductmanagementclub",
+    "linkedinUrl": "https://www.linkedin.com/company/maize-product-management-club",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/maize-product-management-club",
+    "applicationLink": "https://forms.gle/maize-product-management-club-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-27T23:59:00-05:00"
+  },
+  {
+    "id": "club_wolverine-marketing-collective",
+    "name": "Wolverine Marketing Collective",
+    "synopsis": "Wolverine Marketing Collective runs brand campaigns for student organizations and local businesses. Teams handle everything from social media content and photography to market research, brand strategy, and campaign analytics. Recent work includes a rebrand for a campus coffee shop and an Instagram campaign that doubled a nonprofit's event attendance.\n\nThe collective is a great fit for creative students who enjoy design, storytelling, and social media, as well as analytical students interested in marketing data. We meet Thursday evenings, and most members spend 2 to 4 hours a week. Membership is rolling: attend a Brand Lab workshop to join a campaign team.",
+    "clubTypes": [
+      "Product & Marketing"
+    ],
+    "genres": [
+      "Business",
+      "Media"
+    ],
+    "themes": [
+      "Design",
+      "Social Media"
+    ],
+    "schoolAffiliations": [
+      "Ross"
+    ],
+    "recruitingStatus": "Rolling",
+    "memberCount": 40,
+    "meetingInfo": "Thursdays 6pm, Ross R1250",
+    "websiteUrl": "https://wolverine-marketing-collective.org",
+    "instagramUrl": "https://instagram.com/wolverinemarketingcollective",
+    "linkedinUrl": "https://www.linkedin.com/company/wolverine-marketing-collective",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/wolverine-marketing-collective",
+    "applicationLink": "https://maizepages.umich.edu/organization/wolverine-marketing-collective"
+  },
+  {
+    "id": "club_phi-sigma-wolverine",
+    "name": "Phi Sigma Wolverine",
+    "synopsis": "Phi Sigma Wolverine is a co-ed professional business fraternity focused on professional development, community service, and lifelong friendships. Members take part in resume and interview workshops, alumni networking events, case competitions, and service projects throughout Ann Arbor. Our alumni network spans consulting, finance, tech, and marketing.\n\nWe welcome students from every major who want to grow professionally within a close-knit community. Rush runs during the second week of winter term and includes a casual meet-the-chapter night, a professional night, and invite-only interviews. New members complete a semester-long pledge program focused on professional and leadership development.",
+    "clubTypes": [
+      "Professional Fraternity"
+    ],
+    "genres": [
+      "Business"
+    ],
+    "themes": [
+      "Leadership",
+      "Mentorship"
+    ],
+    "recruitingStatus": "Upcoming",
+    "memberCount": 90,
+    "meetingInfo": "Sundays 7pm, Michigan Union 2105",
+    "websiteUrl": "https://phi-sigma-wolverine.org",
+    "instagramUrl": "https://instagram.com/phisigmawolverine",
+    "linkedinUrl": "https://www.linkedin.com/company/phi-sigma-wolverine",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/phi-sigma-wolverine",
+    "applicationLink": "https://forms.gle/phi-sigma-wolverine-application",
+    "applicationOpens": "2027-01-11T09:00:00-05:00",
+    "applicationDeadline": "2027-01-25T23:59:00-05:00"
+  },
+  {
+    "id": "club_maize-media-collective",
+    "name": "Maize Media Collective",
+    "synopsis": "Maize Media Collective is a student-run media group that produces a campus lifestyle magazine, a network of student podcasts, and a short-form video channel. Members pitch, report, write, edit, shoot, and produce stories about campus life, culture, and the Ann Arbor community.\n\nThe collective welcomes writers, photographers, videographers, designers, and social media creators at any experience level. You can contribute to a single story or join an editorial team. The commitment ranges from 2 to 6 hours a week depending on your role. Membership is rolling; come to a Monday pitch meeting to get started.",
+    "clubTypes": [
+      "Media & Publications"
+    ],
+    "genres": [
+      "Media",
+      "Arts"
+    ],
+    "themes": [
+      "Social Media",
+      "Design"
+    ],
+    "recruitingStatus": "Rolling",
+    "memberCount": 60,
+    "meetingInfo": "Mondays 7pm, Student Publications Building",
+    "websiteUrl": "https://maize-media-collective.org",
+    "instagramUrl": "https://instagram.com/maizemediacollective",
+    "linkedinUrl": "https://www.linkedin.com/company/maize-media-collective",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/maize-media-collective",
+    "applicationLink": "https://maizepages.umich.edu/organization/maize-media-collective"
+  },
+  {
+    "id": "club_blue-notes-a-cappella",
+    "name": "Blue Notes A Cappella",
+    "synopsis": "Blue Notes A Cappella is a co-ed a cappella group that performs pop, R&B, and indie arrangements at campus events, charity concerts, and the International Championship of Collegiate A Cappella. Members arrange music, beatbox, and perform in two major concerts each year, including our end-of-semester winter show at Rackham Auditorium.\n\nSingers of all voice parts are welcome, and formal music training is not required. Rehearsals run Tuesday and Thursday nights for about 6 hours a week. Auditions are held at the start of winter term: prepare about 30 seconds of a song of your choice, and selected singers are invited to a callback.",
+    "clubTypes": [
+      "Performing Arts"
+    ],
+    "genres": [
+      "Arts"
+    ],
+    "themes": [
+      "Music"
+    ],
+    "recruitingStatus": "Upcoming",
+    "memberCount": 18,
+    "meetingInfo": "Tuesdays & Thursdays 9pm, Moore Building",
+    "websiteUrl": "https://blue-notes-a-cappella.org",
+    "instagramUrl": "https://instagram.com/bluenotesacappella",
+    "linkedinUrl": "https://www.linkedin.com/company/blue-notes-a-cappella",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/blue-notes-a-cappella",
+    "applicationLink": "https://forms.gle/blue-notes-a-cappella-application",
+    "applicationOpens": "2027-01-08T09:00:00-05:00",
+    "applicationDeadline": "2027-01-16T23:59:00-05:00"
+  },
+  {
+    "id": "club_latin-american-business-society",
+    "name": "Latin American Business Society",
+    "synopsis": "Latin American Business Society connects Latinx students with recruiting resources, alumni mentors, and cultural community across campus. We host recruiting panels with alumni in consulting, banking, and tech, run resume and interview workshops, and organize cultural socials that celebrate the diversity of Latin America.\n\nThe society is open to all students who want to support diversity and inclusion in business, regardless of major or background. Members are paired with an alumni mentor and get access to a shared recruiting resource library. The commitment is about 2 to 3 hours every other week. Applications are short and focus on what you hope to gain from the community.",
+    "clubTypes": [
+      "Cultural",
+      "Professional Development"
+    ],
+    "genres": [
+      "Cultural",
+      "Business"
+    ],
+    "themes": [
+      "Diversity & Inclusion",
+      "Mentorship",
+      "Finance"
+    ],
+    "schoolAffiliations": [
+      "Ross"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 70,
+    "meetingInfo": "Every other Wednesday 7pm, Ross R0210",
+    "websiteUrl": "https://latin-american-business-society.org",
+    "instagramUrl": "https://instagram.com/latinamericanbusinesssociety",
+    "linkedinUrl": "https://www.linkedin.com/company/latin-american-business-society",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/latin-american-business-society",
+    "applicationLink": "https://forms.gle/latin-american-business-society-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-02-03T23:59:00-05:00"
+  },
+  {
+    "id": "club_global-wolverines-exchange",
+    "name": "Global Wolverines Exchange",
+    "synopsis": "Global Wolverines Exchange brings international and domestic students together through cultural nights, language exchanges, and a buddy program that pairs new international students with current students. Our signature events include Lunar New Year Night, Diwali celebrations, and a spring international food festival.\n\nThe exchange is a welcoming community for anyone interested in global affairs, cultures, and languages. You can attend events casually or join the planning committee to help organize them. Most members spend 1 to 3 hours a week. Membership is rolling, so join anytime through Maize Pages.",
+    "clubTypes": [
+      "Cultural"
+    ],
+    "genres": [
+      "Cultural"
+    ],
+    "themes": [
+      "Global Affairs",
+      "Diversity & Inclusion"
+    ],
+    "recruitingStatus": "Rolling",
+    "memberCount": 150,
+    "meetingInfo": "Fridays 5pm, Trotter Multicultural Center",
+    "websiteUrl": "https://global-wolverines-exchange.org",
+    "instagramUrl": "https://instagram.com/globalwolverinesexchange",
+    "linkedinUrl": "https://www.linkedin.com/company/global-wolverines-exchange",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/global-wolverines-exchange",
+    "applicationLink": "https://maizepages.umich.edu/organization/global-wolverines-exchange"
+  },
+  {
+    "id": "club_maize-mentors",
+    "name": "Maize Mentors",
+    "synopsis": "Maize Mentors pairs Michigan students with middle schoolers in Ann Arbor and Ypsilanti for weekly tutoring and mentorship. Volunteers help with homework in math, reading, and science, lead enrichment activities, and serve as consistent role models. Our program also hosts campus visit days that introduce students to college life.\n\nThe program is ideal for students interested in education, mentorship, and social impact, and it is a meaningful way to connect with the community beyond campus. Volunteers commit to one 2-hour site visit each week plus a monthly reflection meeting. Applications require a background check and a short orientation, which we help you complete.",
+    "clubTypes": [
+      "Service"
+    ],
+    "genres": [
+      "Service"
+    ],
+    "themes": [
+      "Education",
+      "Mentorship",
+      "Social Impact"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 130,
+    "meetingInfo": "Weekly site visits, Ann Arbor Public Schools",
+    "websiteUrl": "https://maize-mentors.org",
+    "instagramUrl": "https://instagram.com/maizementors",
+    "linkedinUrl": "https://www.linkedin.com/company/maize-mentors",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/maize-mentors",
+    "applicationLink": "https://forms.gle/maize-mentors-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-22T23:59:00-05:00"
+  },
+  {
+    "id": "club_huron-river-restoration-corps",
+    "name": "Huron River Restoration Corps",
+    "synopsis": "Huron River Restoration Corps does hands-on environmental restoration along the Huron River watershed. Members remove invasive species, plant native trees and wildflowers, and collect water quality and stream insect data that is shared with local environmental agencies. Each outing is led by trained student leaders and partner ecologists.\n\nThe corps is a great fit for students who care about sustainability, ecology, and the outdoors, and no science background is needed. Outings take place on Saturday mornings and last about three hours, so you can participate as often as your schedule allows. Membership is rolling; sign up for any outing to join.",
+    "clubTypes": [
+      "Service"
+    ],
+    "genres": [
+      "Service",
+      "Science"
+    ],
+    "themes": [
+      "Sustainability"
+    ],
+    "schoolAffiliations": [
+      "SEAS"
+    ],
+    "recruitingStatus": "Rolling",
+    "memberCount": 45,
+    "meetingInfo": "Saturday mornings, Huron River sites",
+    "websiteUrl": "https://huron-river-restoration-corps.org",
+    "instagramUrl": "https://instagram.com/huronriverrestorationcorps",
+    "linkedinUrl": "https://www.linkedin.com/company/huron-river-restoration-corps",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/huron-river-restoration-corps",
+    "applicationLink": "https://maizepages.umich.edu/organization/huron-river-restoration-corps"
+  },
+  {
+    "id": "club_michigan-policy-debate-union",
+    "name": "Michigan Policy Debate Union",
+    "synopsis": "Michigan Policy Debate Union is a competitive debate team that travels to national tournaments and hosts public debates on campus about pressing policy questions, from AI regulation to climate policy and global affairs. Debaters research complex issues, build arguments, and sharpen their public speaking and critical thinking skills.\n\nThe team welcomes both experienced debaters and complete beginners, and our coaches run an intro track for first-time competitors. Practice takes place Monday and Wednesday evenings, and tournament travel is optional. Expect about 6 hours a week. Applications include a short statement and a practice round with a coach.",
+    "clubTypes": [
+      "Policy & Debate"
+    ],
+    "genres": [
+      "Policy"
+    ],
+    "themes": [
+      "Global Affairs",
+      "Leadership"
+    ],
+    "schoolAffiliations": [
+      "LSA",
+      "Ford School"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 35,
+    "meetingInfo": "Mondays & Wednesdays 7pm, Haven Hall",
+    "websiteUrl": "https://michigan-policy-debate-union.org",
+    "instagramUrl": "https://instagram.com/michiganpolicydebateunion",
+    "linkedinUrl": "https://www.linkedin.com/company/michigan-policy-debate-union",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/michigan-policy-debate-union",
+    "applicationLink": "https://forms.gle/michigan-policy-debate-union-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-01-28T23:59:00-05:00"
+  },
+  {
+    "id": "club_biotech-research-society",
+    "name": "Biotech Research Society",
+    "synopsis": "Biotech Research Society connects undergraduates with research opportunities in biotechnology and the life sciences. We help members find and apply to faculty labs, run a journal club that discusses recent breakthroughs in areas like CRISPR and immunotherapy, and host grant-writing and scientific poster workshops. Members also present their own work at an annual undergraduate research symposium.\n\nThe society is ideal for pre-med, biology, biomedical engineering, public health, and data science students interested in healthcare research. Expect 2 to 4 hours a week, plus your own lab hours once placed. Applications are open now and ask about your research interests and any lab or coursework experience.",
+    "clubTypes": [
+      "Research"
+    ],
+    "genres": [
+      "Science",
+      "Health"
+    ],
+    "themes": [
+      "Healthcare",
+      "Data Science"
+    ],
+    "recruitingStatus": "Open",
+    "memberCount": 60,
+    "meetingInfo": "Thursdays 6pm, Palmer Commons",
+    "websiteUrl": "https://biotech-research-society.org",
+    "instagramUrl": "https://instagram.com/biotechresearchsociety",
+    "linkedinUrl": "https://www.linkedin.com/company/biotech-research-society",
+    "maizePagesUrl": "https://maizepages.umich.edu/organization/biotech-research-society",
+    "applicationLink": "https://forms.gle/biotech-research-society-application",
+    "applicationOpens": "2026-12-01T09:00:00-05:00",
+    "applicationDeadline": "2027-02-05T23:59:00-05:00"
+  }
+]

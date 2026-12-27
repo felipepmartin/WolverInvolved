@@ -1,0 +1,19 @@
+{
+  "name": "wolverinvolved-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone WolverInvolved backend that replaces the C3 AI platform for the React UI.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "reset": "node src/index.js --reset",
+    "review-tags": "node src/index.js --review-tags",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  }
+}

@@ -1,0 +1,492 @@
+[
+  {
+    "id": "contact_maize-strategy-group_1",
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "name": "Recruitment Inbox",
+    "contactKind": "General",
+    "contactRole": "Recruitment Inbox",
+    "email": "msg-recruitment@umich.edu"
+  },
+  {
+    "id": "contact_maize-strategy-group_2",
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "name": "Avery Chen",
+    "contactKind": "Person",
+    "contactRole": "VP of Recruitment",
+    "email": "averyc@umich.edu"
+  },
+  {
+    "id": "contact_maize-strategy-group_3",
+    "club": {
+      "id": "club_maize-strategy-group"
+    },
+    "name": "Daniel Okafor",
+    "contactKind": "Person",
+    "contactRole": "President",
+    "email": "dokafor@umich.edu"
+  },
+  {
+    "id": "contact_diag-consulting-partners_1",
+    "club": {
+      "id": "club_diag-consulting-partners"
+    },
+    "name": "Recruitment Inbox",
+    "contactKind": "General",
+    "contactRole": "Recruitment Inbox",
+    "email": "dcp-board@umich.edu"
+  },
+  {
+    "id": "contact_diag-consulting-partners_2",
+    "club": {
+      "id": "club_diag-consulting-partners"
+    },
+    "name": "Lena Park",
+    "contactKind": "Person",
+    "contactRole": "Director of Recruitment",
+    "email": "lenapark@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-impact-consulting_1",
+    "club": {
+      "id": "club_wolverine-impact-consulting"
+    },
+    "name": "General Inbox",
+    "contactKind": "General",
+    "contactRole": "General Inbox",
+    "email": "wic-info@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-impact-consulting_2",
+    "club": {
+      "id": "club_wolverine-impact-consulting"
+    },
+    "name": "Maya Robinson",
+    "contactKind": "Person",
+    "contactRole": "VP of Membership",
+    "email": "mayarob@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-capital-partners_1",
+    "club": {
+      "id": "club_wolverine-capital-partners"
+    },
+    "name": "Recruiting Inbox",
+    "contactKind": "General",
+    "contactRole": "Recruiting Inbox",
+    "email": "wcp-recruiting@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-capital-partners_2",
+    "club": {
+      "id": "club_wolverine-capital-partners"
+    },
+    "name": "Ethan Brooks",
+    "contactKind": "Person",
+    "contactRole": "Head of Recruiting",
+    "email": "ebrooks@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-capital-partners_3",
+    "club": {
+      "id": "club_wolverine-capital-partners"
+    },
+    "name": "Sara Haddad",
+    "contactKind": "Person",
+    "contactRole": "Portfolio Manager",
+    "email": "shaddad@umich.edu"
+  },
+  {
+    "id": "contact_arbor-value-fund_1",
+    "club": {
+      "id": "club_arbor-value-fund"
+    },
+    "name": "General Inbox",
+    "contactKind": "General",
+    "contactRole": "General Inbox",
+    "email": "arborvalue@umich.edu"
+  },
+  {
+    "id": "contact_blue-maize-women-in-finance_1",
+    "club": {
+      "id": "club_blue-maize-women-in-finance"
+    },
+    "name": "Board Inbox",
+    "contactKind": "General",
+    "contactRole": "Board Inbox",
+    "email": "bmwif-board@umich.edu"
+  },
+  {
+    "id": "contact_blue-maize-women-in-finance_2",
+    "club": {
+      "id": "club_blue-maize-women-in-finance"
+    },
+    "name": "Grace Liu",
+    "contactKind": "Person",
+    "contactRole": "VP of Recruitment",
+    "email": "graceliu@umich.edu"
+  },
+  {
+    "id": "contact_hack-blue_1",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "name": "Recruitment Inbox",
+    "contactKind": "General",
+    "contactRole": "Recruitment Inbox",
+    "email": "hackblue-recruit@umich.edu"
+  },
+  {
+    "id": "contact_hack-blue_2",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "name": "Noah Patel",
+    "contactKind": "Person",
+    "contactRole": "Director of Engineering",
+    "email": "noahpat@umich.edu"
+  },
+  {
+    "id": "contact_hack-blue_3",
+    "club": {
+      "id": "club_hack-blue"
+    },
+    "name": "Chloe Martin",
+    "contactKind": "Person",
+    "contactRole": "Recruitment Chair",
+    "email": "chloemar@umich.edu"
+  },
+  {
+    "id": "contact_diag-dev-studio_1",
+    "club": {
+      "id": "club_diag-dev-studio"
+    },
+    "name": "Studio Inbox",
+    "contactKind": "General",
+    "contactRole": "Studio Inbox",
+    "email": "diagdev@umich.edu"
+  },
+  {
+    "id": "contact_diag-dev-studio_2",
+    "club": {
+      "id": "club_diag-dev-studio"
+    },
+    "name": "Isabella Gomez",
+    "contactKind": "Person",
+    "contactRole": "Studio Director",
+    "email": "igomez@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-ai-collective_1",
+    "club": {
+      "id": "club_wolverine-ai-collective"
+    },
+    "name": "General Inbox",
+    "contactKind": "General",
+    "contactRole": "General Inbox",
+    "email": "wolverine-ai@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-ai-collective_2",
+    "club": {
+      "id": "club_wolverine-ai-collective"
+    },
+    "name": "Arjun Mehta",
+    "contactKind": "Person",
+    "contactRole": "President",
+    "email": "arjunm@umich.edu"
+  },
+  {
+    "id": "contact_maize-data-science-society_1",
+    "club": {
+      "id": "club_maize-data-science-society"
+    },
+    "name": "General Inbox",
+    "contactKind": "General",
+    "contactRole": "General Inbox",
+    "email": "mdss@umich.edu"
+  },
+  {
+    "id": "contact_maize-solar-racing_1",
+    "club": {
+      "id": "club_maize-solar-racing"
+    },
+    "name": "Recruitment Inbox",
+    "contactKind": "General",
+    "contactRole": "Recruitment Inbox",
+    "email": "maizesolar-recruit@umich.edu"
+  },
+  {
+    "id": "contact_maize-solar-racing_2",
+    "club": {
+      "id": "club_maize-solar-racing"
+    },
+    "name": "Owen Fischer",
+    "contactKind": "Person",
+    "contactRole": "Chief Engineer",
+    "email": "owenf@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-rocketry-lab_1",
+    "club": {
+      "id": "club_wolverine-rocketry-lab"
+    },
+    "name": "Team Inbox",
+    "contactKind": "General",
+    "contactRole": "Team Inbox",
+    "email": "wrl-team@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-rocketry-lab_2",
+    "club": {
+      "id": "club_wolverine-rocketry-lab"
+    },
+    "name": "Hannah Kowalski",
+    "contactKind": "Person",
+    "contactRole": "Recruitment Lead",
+    "email": "hkowal@umich.edu"
+  },
+  {
+    "id": "contact_blue-water-robotics_1",
+    "club": {
+      "id": "club_blue-water-robotics"
+    },
+    "name": "Recruitment Inbox",
+    "contactKind": "General",
+    "contactRole": "Recruitment Inbox",
+    "email": "bluewater-recruit@umich.edu"
+  },
+  {
+    "id": "contact_blue-water-robotics_2",
+    "club": {
+      "id": "club_blue-water-robotics"
+    },
+    "name": "Kevin Tran",
+    "contactKind": "Person",
+    "contactRole": "Software Lead",
+    "email": "kevintr@umich.edu"
+  },
+  {
+    "id": "contact_medtech-design-team_1",
+    "club": {
+      "id": "club_medtech-design-team"
+    },
+    "name": "General Inbox",
+    "contactKind": "General",
+    "contactRole": "General Inbox",
+    "email": "medtech-design@umich.edu"
+  },
+  {
+    "id": "contact_medtech-design-team_2",
+    "club": {
+      "id": "club_medtech-design-team"
+    },
+    "name": "Priyanka Rao",
+    "contactKind": "Person",
+    "contactRole": "Project Director",
+    "email": "prao@umich.edu"
+  },
+  {
+    "id": "contact_arbor-ventures-society_1",
+    "club": {
+      "id": "club_arbor-ventures-society"
+    },
+    "name": "Founders Inbox",
+    "contactKind": "General",
+    "contactRole": "Founders Inbox",
+    "email": "arborventures@umich.edu"
+  },
+  {
+    "id": "contact_arbor-ventures-society_2",
+    "club": {
+      "id": "club_arbor-ventures-society"
+    },
+    "name": "Liam O'Connor",
+    "contactKind": "Person",
+    "contactRole": "Director of Fellows",
+    "email": "liamoc@umich.edu"
+  },
+  {
+    "id": "contact_maize-product-management-club_1",
+    "club": {
+      "id": "club_maize-product-management-club"
+    },
+    "name": "Recruitment Inbox",
+    "contactKind": "General",
+    "contactRole": "Recruitment Inbox",
+    "email": "mpmc-recruit@umich.edu"
+  },
+  {
+    "id": "contact_maize-product-management-club_2",
+    "club": {
+      "id": "club_maize-product-management-club"
+    },
+    "name": "Sophie Wright",
+    "contactKind": "Person",
+    "contactRole": "VP of Recruitment",
+    "email": "sophiew@umich.edu"
+  },
+  {
+    "id": "contact_wolverine-marketing-collective_1",
+    "club": {
+      "id": "club_wolverine-marketing-collective"
+    },
+    "name": "General Inbox",
+    "contactKind": "General",
+    "contactRole": "General Inbox",
+    "email": "wmc-info@umich.edu"
+  },
+  {
+    "id": "contact_phi-sigma-wolverine_1",
+    "club": {
+      "id": "club_phi-sigma-wolverine"
+    },
+    "name": "Rush Inbox",
+    "contactKind": "General",
+    "contactRole": "Rush Inbox",
+    "email": "psw-rush@umich.edu"
+  },
+  {
+    "id": "contact_phi-sigma-wolverine_2",
+    "club": {
+      "id": "club_phi-sigma-wolverine"
+    },
+    "name": "Marcus Allen",
+    "contactKind": "Person",
+    "contactRole": "VP of Membership",
+    "email": "marcusal@umich.edu"
+  },
+  {
+    "id": "contact_maize-media-collective_1",
+    "club": {
+      "id": "club_maize-media-collective"
+    },
+    "name": "Editors Inbox",
+    "contactKind": "General",
+    "contactRole": "Editors Inbox",
+    "email": "maizemedia@umich.edu"
+  },
+  {
+    "id": "contact_maize-media-collective_2",
+    "club": {
+      "id": "club_maize-media-collective"
+    },
+    "name": "Jada Washington",
+    "contactKind": "Person",
+    "contactRole": "Editor in Chief",
+    "email": "jadaw@umich.edu"
+  },
+  {
+    "id": "contact_blue-notes-a-cappella_1",
+    "club": {
+      "id": "club_blue-notes-a-cappella"
+    },
+    "name": "Auditions Inbox",
+    "contactKind": "General",
+    "contactRole": "Auditions Inbox",
+    "email": "bluenotes@umich.edu"
+  },
+  {
+    "id": "contact_latin-american-business-society_1",
+    "club": {
+      "id": "club_latin-american-business-society"
+    },
+    "name": "Board Inbox",
+    "contactKind": "General",
+    "contactRole": "Board Inbox",
+    "email": "labs-board@umich.edu"
+  },
+  {
+    "id": "contact_latin-american-business-society_2",
+    "club": {
+      "id": "club_latin-american-business-society"
+    },
+    "name": "Diego Hernandez",
+    "contactKind": "Person",
+    "contactRole": "President",
+    "email": "diegohe@umich.edu"
+  },
+  {
+    "id": "contact_global-wolverines-exchange_1",
+    "club": {
+      "id": "club_global-wolverines-exchange"
+    },
+    "name": "General Inbox",
+    "contactKind": "General",
+    "contactRole": "General Inbox",
+    "email": "global-wolverines@umich.edu"
+  },
+  {
+    "id": "contact_maize-mentors_1",
+    "club": {
+      "id": "club_maize-mentors"
+    },
+    "name": "Volunteer Inbox",
+    "contactKind": "General",
+    "contactRole": "Volunteer Inbox",
+    "email": "maizementors@umich.edu"
+  },
+  {
+    "id": "contact_maize-mentors_2",
+    "club": {
+      "id": "club_maize-mentors"
+    },
+    "name": "Rachel Kim",
+    "contactKind": "Person",
+    "contactRole": "Volunteer Coordinator",
+    "email": "rachkim@umich.edu"
+  },
+  {
+    "id": "contact_huron-river-restoration-corps_1",
+    "club": {
+      "id": "club_huron-river-restoration-corps"
+    },
+    "name": "General Inbox",
+    "contactKind": "General",
+    "contactRole": "General Inbox",
+    "email": "hrrc@umich.edu"
+  },
+  {
+    "id": "contact_michigan-policy-debate-union_1",
+    "club": {
+      "id": "club_michigan-policy-debate-union"
+    },
+    "name": "Team Inbox",
+    "contactKind": "General",
+    "contactRole": "Team Inbox",
+    "email": "mpdu@umich.edu"
+  },
+  {
+    "id": "contact_michigan-policy-debate-union_2",
+    "club": {
+      "id": "club_michigan-policy-debate-union"
+    },
+    "name": "Thomas Reed",
+    "contactKind": "Person",
+    "contactRole": "Head Coach",
+    "email": "treed@umich.edu"
+  },
+  {
+    "id": "contact_biotech-research-society_1",
+    "club": {
+      "id": "club_biotech-research-society"
+    },
+    "name": "General Inbox",
+    "contactKind": "General",
+    "contactRole": "General Inbox",
+    "email": "biotech-society@umich.edu"
+  },
+  {
+    "id": "contact_biotech-research-society_2",
+    "club": {
+      "id": "club_biotech-research-society"
+    },
+    "name": "Emily Zhang",
+    "contactKind": "Person",
+    "contactRole": "Research Placement Chair",
+    "email": "emzhang@umich.edu"
+  }
+]
